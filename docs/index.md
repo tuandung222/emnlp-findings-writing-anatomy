@@ -27,7 +27,7 @@ Tám lý do cụ thể. Theo tôi, lý do nào quan trọng hơn thì đứng tr
 
 Findings là nơi EMNLP đăng những bài đủ vững nhưng không được chọn vào chương trình chính. Nhãn đó nói về **việc chọn bài**, không nói về **câu văn**.
 
-Dễ đọc đến từ cách xếp ý, và cách xếp ý thì bài nào cũng làm được. Tôi đo introduction này theo cùng một cách với 13 paper đoạt giải ở [repo trước](https://tuandung222.github.io/paper-opening-anatomy/):
+Dễ đọc đến từ cách xếp ý, và cách xếp ý thì bài nào cũng làm được. Tôi đo introduction này theo cùng một cách với [13 paper đoạt giải](ly-do.md#muoi-ba-paper) ở [repo trước](https://tuandung222.github.io/paper-opening-anatomy/):
 
 --8<-- "so-13.html"
 

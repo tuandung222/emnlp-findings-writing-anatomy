@@ -92,6 +92,28 @@ Câu chuyện *bộ nhớ, tính toán, chất lượng* xuất hiện ở tên 
 
 Xem từng lớp ở [Sợi chỉ xuyên suốt](soi-chi.md).
 
+## 13 paper đoạt giải là những bài nào? { #muoi-ba-paper }
+
+Đây là 13 bài đã phân tích ở [repo trước](https://tuandung222.github.io/paper-opening-anatomy/), đều được trao giải hoặc vào danh sách vinh danh năm 2025-2026. Ở trang này, chúng chỉ làm **mốc so sánh**: nói "câu dài nhất 30 từ" thì khó biết là ngắn hay dài, đặt cạnh 13 bài này mới rõ.
+
+| Tên gọi tắt | Paper | Giải |
+|---|---|---|
+| [Safety Alignment](https://tuandung222.github.io/paper-opening-anatomy/papers/01-safety-alignment/) | [Safety Alignment Should Be Made More Than Just a Few Tokens Deep](https://arxiv.org/abs/2406.05946) | ICLR 2025, Outstanding Paper |
+| [Does RL Really](https://tuandung222.github.io/paper-opening-anatomy/papers/02-rlvr/) | [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](https://arxiv.org/abs/2504.13837) | NeurIPS 2025, Best Paper Runner-up |
+| [Flexibility Trap](https://tuandung222.github.io/paper-opening-anatomy/papers/03-flexibility-trap/) | [The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models](https://arxiv.org/abs/2601.15165) | ICML 2026, Outstanding Paper |
+| [Lost in Conversation](https://tuandung222.github.io/paper-opening-anatomy/papers/04-lost-in-conversation/) | [LLMs Get Lost In Multi-Turn Conversation](https://arxiv.org/abs/2505.06120) | ICLR 2026, Outstanding Paper |
+| [How much memorize](https://tuandung222.github.io/paper-opening-anatomy/papers/05-memorize/) | [How much do language models memorize?](https://arxiv.org/abs/2505.24832) | ICML 2026, Honorable Mention |
+| [Evaluation Artifacts](https://tuandung222.github.io/paper-opening-anatomy/papers/06-evaluation-artifacts/) | [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](https://arxiv.org/abs/2612.15599) | NeurIPS 2026, Runner-up (Evaluations & Datasets) |
+| [Roll the dice](https://tuandung222.github.io/paper-opening-anatomy/papers/07-roll-the-dice/) | [Roll the dice & look before you leap: Going beyond the creative limits of next-token prediction](https://arxiv.org/abs/2504.15266) | ICML 2025, Outstanding Paper |
+| [VGGT](https://tuandung222.github.io/paper-opening-anatomy/papers/08-vggt/) | [VGGT: Visual Geometry Grounded Transformer](https://arxiv.org/abs/2503.11651) | CVPR 2025, Best Paper |
+| [D4RT](https://tuandung222.github.io/paper-opening-anatomy/papers/09-d4rt/) | [Efficiently Reconstructing Dynamic Scenes One D4RT at a Time](https://arxiv.org/abs/2512.08924) | CVPR 2026, Best Paper |
+| [Motion Attribution](https://tuandung222.github.io/paper-opening-anatomy/papers/10-motion-attribution/) | [Motion Attribution for Video Generation](https://arxiv.org/abs/2601.08828) | ICML 2026, Honorable Mention |
+| [Why Diffusion](https://tuandung222.github.io/paper-opening-anatomy/papers/11-diffusion-memorize/) | [Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training](https://arxiv.org/abs/2505.17638) | NeurIPS 2025, Best Paper |
+| [Superposition](https://tuandung222.github.io/paper-opening-anatomy/papers/12-superposition/) | [Superposition Yields Robust Neural Scaling](https://arxiv.org/abs/2505.10465) | NeurIPS 2025, Best Paper Runner-up |
+| [1000 Layers](https://tuandung222.github.io/paper-opening-anatomy/papers/13-1000-layers/) | [1000 Layer Networks for Self-Supervised RL: Scaling Depth Can Enable New Goal-Reaching Capabilities](https://arxiv.org/abs/2503.14858) | NeurIPS 2025, Best Paper |
+
+Bấm tên gọi tắt để xem bài phân tích, bấm tên paper để xem bản gốc trên arXiv. 13 bài này không đại diện cho mọi paper hay, và giải thưởng trao cho nghiên cứu chứ không trao cho câu văn.
+
 ## Bảng số { #bang-so }
 
 --8<-- "so-13.md"
