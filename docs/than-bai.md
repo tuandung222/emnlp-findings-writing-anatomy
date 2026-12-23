@@ -45,7 +45,7 @@ Phần trước dấu hai chấm là tên để gọi. Phần sau liệt kê ba 
 - hai cỡ được chọn **khác nhau**: loss hoạt động như self-distillation. Bản lớn hướng dẫn bản nhỏ, còn bản nhỏ giúp điều chuẩn bản lớn;
 - hai cỡ được chọn **bằng nhau**: loss trở về dạng tương tự R-Drop, một phương pháp đã có.
 
-Cách này nối công thức mới với hai khái niệm đã biết. Theo tôi, đây là chỗ đáng học nhất của phần phương pháp.
+Cách này nối công thức mới với hai khái niệm đã biết. Đây là chỗ rất đáng học ở phần phương pháp.
 
 <span class="mau">Mẫu</span> When [condition 1], this acts as [familiar thing 1]. When [condition 2], it reduces to [familiar thing 2].
 { .dongmau }

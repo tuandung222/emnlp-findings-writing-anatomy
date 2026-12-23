@@ -34,4 +34,4 @@ python3 -m venv .venv
 
 ## Bản quyền
 
-Phần phân tích: [CC BY 4.0](LICENSE). Paper gốc thuộc về các tác giả, cũng theo CC BY 4.0. Chi tiết: [Nguồn và bản quyền](docs/nguon.md). Trang này độc lập với nhóm tác giả.
+Phần phân tích: [CC BY 4.0](LICENSE). Paper gốc thuộc về các tác giả, cũng theo CC BY 4.0. Chi tiết: [Nguồn và bản quyền](docs/nguon.md). Repo này độc lập với nhóm tác giả.

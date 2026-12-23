@@ -1,6 +1,6 @@
 # Vì sao EDWARD-NMT dễ đọc
 
-Trang này phân tích cách viết của **một** paper: [EDWARD-NMT](https://arxiv.org/abs/2610.32115) (Edward Nguyen và cộng sự, EMNLP 2026 Findings). Phần lớn dành cho abstract và introduction, đọc từng câu một.
+Repo này phân tích cách viết của **một** paper: [EDWARD-NMT](https://arxiv.org/abs/2610.32115) (Edward Nguyen và cộng sự, EMNLP 2026 Findings). Phần lớn dành cho abstract và introduction, đọc từng câu một.
 
 Paper nói về Mixture-of-Experts (MoE) cho dịch máy. MoE là kiểu mạng có nhiều mạng con gọi là *expert*, và mỗi token chỉ đi qua một vài expert. Chủ đề khá kỹ thuật, nhưng ý chính hiện ra ngay từ abstract.
 
@@ -12,7 +12,7 @@ Cả bài xoay quanh **một ý chính**:
 
 Abstract đã nói đủ ý này. Thứ tự *bộ nhớ, tính toán, chất lượng* được giữ từ tên bài, qua abstract và introduction, tới phần phương pháp.
 
-Tám đặc điểm giúp bài dễ đọc, xếp theo mức quan trọng mà tôi đánh giá:
+Tám đặc điểm giúp bài dễ đọc, xếp theo mức quan trọng do repo này đánh giá:
 
 1. Đoạn 2 của introduction nêu hai vấn đề, đoạn 3 giải từng vấn đề theo đúng thứ tự. [Chi tiết](ly-do.md#ly-do-1)
 2. Tên phương pháp cho biết ba phần chính và thứ tự trình bày. [Chi tiết](ly-do.md#ly-do-2)
@@ -27,7 +27,7 @@ Tám đặc điểm giúp bài dễ đọc, xếp theo mức quan trọng mà t�
 
 Findings là nơi đăng những bài được đánh giá là đủ tốt để công bố nhưng không nằm trong chương trình chính của EMNLP. Nhãn này nói về việc chọn bài, không cho biết bài viết dễ hay khó đọc.
 
-Để có mốc so sánh, tôi đo introduction của bài này và của [13 paper đoạt giải](ly-do.md#muoi-ba-paper) theo cùng một cách:
+Để có mốc so sánh, introduction của bài này và của [13 paper đoạt giải](ly-do.md#muoi-ba-paper) được đo theo cùng một cách:
 
 --8<-- "so-13.html"
 
@@ -56,13 +56,13 @@ Nếu chỉ có 10 phút, hãy đọc [đoạn 2 và 3 của introduction](intro
 
 - **A3** là câu 3 của abstract. **I2.5** là câu 5, đoạn 2 của introduction.
 - Biểu đồ độ dài câu: mỗi cột là một câu, số trên cột là số từ. <span class="key key-short"></span> ≤12 từ, <span class="key key-mid"></span> 13-34 từ, <span class="key key-long"></span> ≥35 từ.
-- **Abstract được trích nguyên văn.** Chỗ ==tô vàng== là do trang này đánh dấu.
+- **Abstract được trích nguyên văn.** Chỗ ==tô vàng== là phần được đánh dấu thêm.
 - **Introduction và thân bài không được chép vào đây.** Nút **Mở bản gốc tại đây** hiện đoạn tương ứng, tải thẳng từ arXiv khi bạn bấm.
 - Các thuật ngữ như *expert*, *router*, *loss*, *checkpoint* được giữ nguyên tiếng Anh.
 
 ## Lưu ý khi đọc
 
-- "Dễ đọc" là nhận định của người phân tích. Trang này không khảo sát người đọc.
-- Các nhận xét kiểu "cách viết này giúp người đọc" cũng là cách lý giải của trang này, chưa được kiểm chứng bằng thí nghiệm.
+- "Dễ đọc" là nhận định khi phân tích, chưa có khảo sát người đọc.
+- Các nhận xét kiểu "cách viết này giúp người đọc" cũng là cách lý giải của repo này, chưa được kiểm chứng bằng thí nghiệm.
 - Số đo cho biết bài này khác 13 bài kia ở đâu, chưa đủ để kết luận rằng viết như vậy thì bài sẽ dễ đọc.
-- Trang này phân tích cách viết, không đánh giá phương pháp hay kết quả của paper. Phân tích dựa trên bản arXiv v1.
+- Repo này phân tích cách viết, không đánh giá phương pháp hay kết quả của paper. Phân tích dựa trên bản arXiv v1.

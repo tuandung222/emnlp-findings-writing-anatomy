@@ -151,7 +151,7 @@ Thứ tự này khó đảo. Ví dụ, nếu đưa A4 lên trước A2 thì ba k
 
 ## Gợi ý cải thiện { #goi-y }
 
-Abstract không có con số kết quả nào, dù trong bài có sẵn. Dưới đây là một cách viết lại A5, A6 và A7. Câu do trang này viết, số lấy từ [Bảng 3](https://arxiv.org/html/2610.32115v1#S5.T3) của paper:
+Abstract không có con số kết quả nào, dù trong bài có sẵn. Dưới đây là một cách viết lại A5, A6 và A7. Câu do repo này viết, số lấy từ [Bảng 3](https://arxiv.org/html/2610.32115v1#S5.T3) của paper:
 
 > <b class="so">A5-6</b> On a five-domain German-English benchmark, the full model beats Transformer Big by 0.62 BLEU while activating 161M parameters instead of 210M.
 >

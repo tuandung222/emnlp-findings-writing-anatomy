@@ -1,12 +1,12 @@
 # Điểm cần cải thiện
 
-Bài có bố cục tốt, nhưng vẫn có những chỗ không nên bắt chước. Các nhận xét dưới đây chỉ nói về cách viết. Câu gợi ý do trang này tự viết, số lấy từ các bảng của paper.
+Bài có bố cục tốt, nhưng vẫn có những chỗ không nên bắt chước. Các nhận xét dưới đây chỉ nói về cách viết. Câu gợi ý do repo này tự viết, số lấy từ các bảng của paper.
 
 ## 1. Thiếu số liệu trong abstract và introduction { #khong-co-so }
 
 Trong 26 câu của hai phần này, không câu nào cho biết phương pháp hơn bao nhiêu. Các từ *strong*, *highly capable*, *improved* chỉ rõ nghĩa khi đọc tới mục 5.
 
-Theo tôi, đây là điểm đáng sửa nhất, vì số đã có trong [Bảng 3](https://arxiv.org/html/2610.32115v1#S5.T3).
+Đây là điểm nên sửa trước tiên, vì số đã có trong [Bảng 3](https://arxiv.org/html/2610.32115v1#S5.T3).
 
 | Ý trong bài | Có thể viết |
 |---|---|
@@ -58,7 +58,7 @@ Khi so với các MoE khác, abstract và kết luận viết *matches or exceed
 
 ## 6. Thông tin chưa khớp giữa các phần { #khung-lai }
 
-Những chỗ dưới đây có thể chỉ do cách trình bày, hoặc do tôi hiểu chưa đúng ý tác giả. Người đọc kỹ sẽ cần thêm một câu giải thích.
+Những chỗ dưới đây có thể chỉ do cách trình bày, hoặc do repo này hiểu chưa đúng ý tác giả. Người đọc kỹ sẽ cần thêm một câu giải thích.
 
 | Vị trí 1 | Vị trí 2 | Câu hỏi |
 |---|---|---|
@@ -78,8 +78,8 @@ Bài vài lần nói tới độ khó của token nhưng không cho ví dụ tok
 
 > A comma and a rare medical term cost the same under top-k routing, although only one of them is hard to translate.
 
-Đây là ví dụ minh họa của trang này. Paper không báo cáo router xử lý hai loại token đó ra sao.
+Ví dụ này chỉ để minh họa. Paper không báo cáo router xử lý hai loại token đó ra sao.
 
 ## Nhận xét chung
 
-Các điểm trên không làm thay đổi thứ tự trình bày: vấn đề, lời giải, kết quả. Theo tôi, đó là lý do bài vẫn dễ đọc. Khi sửa bản nháp, nên xem lại thứ tự ý trước, rồi mới tới số liệu và từ ngữ.
+Các điểm trên không làm thay đổi thứ tự trình bày: vấn đề, lời giải, kết quả. Có lẽ vì vậy mà bài vẫn dễ đọc. Khi sửa bản nháp, nên xem lại thứ tự ý trước, rồi mới tới số liệu và từ ngữ.

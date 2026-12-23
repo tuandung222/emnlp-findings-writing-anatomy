@@ -47,7 +47,7 @@ Không có câu nào từ 35 từ trở lên. Đoạn 2 mở đầu bằng hai c
 <li><b>I2.6</b> <span><em>Consequently,</em> chưa có một khung chung để điều chỉnh cả bộ nhớ lẫn tính toán ngay lúc chạy. (17 từ, khoảng trống nghiên cứu)</span></li>
 </ul>
 
-Theo tôi, đây là đoạn đáng học nhất của bài. Chỉ đọc từ đầu câu đã thấy được lập luận:
+Repo này đánh giá đây là đoạn đáng học nhất của bài. Chỉ đọc từ đầu câu đã thấy được lập luận:
 
 > **Despite** ... **First** ... **While** ... **Second** ... **Although** ... **Consequently** ...
 

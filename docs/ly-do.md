@@ -1,6 +1,6 @@
 # Tám đặc điểm giúp bài dễ đọc
 
-Với mỗi đặc điểm, trang này nói tác giả làm gì, vì sao cách đó có ích, và khi nào nên cẩn thận. Phần "vì sao" là cách lý giải của trang này.
+Mỗi mục cho biết tác giả làm gì, vì sao cách đó có ích, và khi nào nên cẩn thận. Phần "vì sao" là cách lý giải của repo này.
 
 ## 1. Mỗi vấn đề có một lời giải tương ứng { #ly-do-1 }
 

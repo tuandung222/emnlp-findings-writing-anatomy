@@ -9,16 +9,16 @@
 - **Bản dùng để phân tích:** [arXiv:2610.32115v1](https://arxiv.org/abs/2610.32115v1), 23/10/2026
 - **Giấy phép:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-Trang này độc lập với các tác giả của paper. Họ không viết và cũng không duyệt nội dung ở đây.
+Repo này độc lập với các tác giả của paper. Họ không viết và cũng không duyệt nội dung ở đây.
 
 ## Quyền tác giả
 
 | Nội dung | Tác giả |
 |---|---|
-| Abstract trích nguyên văn | Các tác giả EDWARD-NMT. Phần tô vàng do trang này thêm |
+| Abstract trích nguyên văn | Các tác giả EDWARD-NMT. Phần tô vàng được thêm vào |
 | Introduction, hình, bảng hiện ra khi bấm nút | Các tác giả EDWARD-NMT, arXiv phục vụ trực tiếp |
-| Lời phân tích, bảng đối chiếu, biểu đồ | Trang này, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Câu gợi ý sửa, khung, ví dụ TIDE-Cache | Trang này tự viết. TIDE-Cache là ví dụ giả định, số liệu chỉ để minh họa |
+| Lời phân tích, bảng đối chiếu, biểu đồ | Repo này, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Câu gợi ý sửa, khung, ví dụ TIDE-Cache | Repo này. TIDE-Cache là ví dụ giả định, số liệu chỉ để minh họa |
 
 ## Số liệu của 13 paper so sánh
 
