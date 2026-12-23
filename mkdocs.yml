@@ -1,0 +1,69 @@
+site_name: Giải phẫu cách viết của EDWARD-NMT
+copyright: 'Phần phân tích: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Paper gốc thuộc về các tác giả của EDWARD-NMT.'
+site_description: Vì sao một paper EMNLP Findings lại dễ đọc. Phân tích từng câu abstract và introduction.
+site_url: https://tuandung222.github.io/edward-nmt-writing-anatomy/
+repo_url: https://github.com/tuandung222/edward-nmt-writing-anatomy
+repo_name: edward-nmt-writing-anatomy
+
+theme:
+  name: material
+  language: vi
+  font:
+    text: Noto Sans
+    code: Noto Sans Mono
+  icon:
+    logo: material/text-box-search-outline
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle: {icon: material/weather-night, name: Chuyển sang nền tối}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle: {icon: material/weather-sunny, name: Chuyển sang nền sáng}
+
+watch: [snippets]
+
+extra_javascript: [javascripts/ban-goc.js]
+extra_css: [stylesheets/extra.css]
+
+plugins:
+  - search:
+      lang: [vi, en]
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc: {permalink: true}
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.mark
+  - pymdownx.superfences
+  - pymdownx.tabbed: {alternate_style: true}
+  - pymdownx.snippets:
+      base_path:
+        - !relative $config_dir/snippets
+      check_paths: true
+
+validation:
+  links: {anchors: warn, not_found: warn}
+
+nav:
+  - Trang chủ: index.md
+  - Abstract: abstract.md
+  - Introduction: introduction.md
+  - Tám lý do dễ đọc: ly-do.md
+  - Sợi chỉ xuyên suốt: soi-chi.md
+  - Phần thân bài: than-bai.md
+  - Chỗ còn vướng: cho-vuong.md
+  - Khung rút ra: khung.md
+  - Nguồn: nguon.md

@@ -1,0 +1,285 @@
+{
+ "paper": "2610.32115v1",
+ "abstract": [
+  17,
+  31,
+  35,
+  48,
+  17,
+  13,
+  18
+ ],
+ "intro": [
+  [
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   13,
+   18,
+   14,
+   17
+  ],
+  [
+   30,
+   24,
+   28,
+   28
+  ],
+  [
+   20,
+   17,
+   27,
+   6
+  ],
+  [
+   19
+  ],
+  [
+   22
+  ],
+  [
+   30
+  ]
+ ],
+ "sections": {
+  "Abstract": {
+   "sents": 7,
+   "words": 179,
+   "mean": 25.6,
+   "max": 48,
+   "short": 0,
+   "long": 29
+  },
+  "Introduction": {
+   "sents": 19,
+   "words": 385,
+   "mean": 20.3,
+   "max": 30,
+   "short": 16,
+   "long": 0
+  },
+  "Related work": {
+   "sents": 16,
+   "words": 333,
+   "mean": 20.8,
+   "max": 30,
+   "short": 19,
+   "long": 0
+  },
+  "Phương pháp": {
+   "sents": 59,
+   "words": 966,
+   "mean": 16.4,
+   "max": 48,
+   "short": 37,
+   "long": 2
+  },
+  "Thiết lập": {
+   "sents": 26,
+   "words": 429,
+   "mean": 16.5,
+   "max": 68,
+   "short": 38,
+   "long": 4
+  },
+  "Kết quả": {
+   "sents": 50,
+   "words": 998,
+   "mean": 20.0,
+   "max": 41,
+   "short": 18,
+   "long": 8
+  },
+  "Kết luận": {
+   "sents": 6,
+   "words": 118,
+   "mean": 19.7,
+   "max": 26,
+   "short": 0,
+   "long": 0
+  },
+  "Hạn chế": {
+   "sents": 8,
+   "words": 169,
+   "mean": 21.1,
+   "max": 28,
+   "short": 0,
+   "long": 0
+  },
+  "Phụ lục A": {
+   "sents": 67,
+   "words": 1152,
+   "mean": 17.2,
+   "max": 41,
+   "short": 37,
+   "long": 6
+  },
+  "Phụ lục B": {
+   "sents": 61,
+   "words": 1372,
+   "mean": 22.5,
+   "max": 71,
+   "short": 20,
+   "long": 8
+  }
+ },
+ "intro_style": {
+  "sents": 19,
+  "words": 385,
+  "mean": 20.3,
+  "max": 30,
+  "short": 16,
+  "long": 0,
+  "signpost": 58,
+  "purpose": 16,
+  "praise": 26
+ },
+ "award_intros": {
+  "Safety Alignment": {
+   "sents": 27,
+   "words": 696,
+   "mean": 25.8,
+   "max": 47,
+   "short": 7,
+   "long": 26,
+   "signpost": 41,
+   "purpose": 7,
+   "praise": 7
+  },
+  "Does RL Really": {
+   "sents": 39,
+   "words": 925,
+   "mean": 23.7,
+   "max": 43,
+   "short": 13,
+   "long": 15,
+   "signpost": 23,
+   "purpose": 8,
+   "praise": 18
+  },
+  "Flexibility Trap": {
+   "sents": 35,
+   "words": 742,
+   "mean": 21.2,
+   "max": 39,
+   "short": 14,
+   "long": 3,
+   "signpost": 17,
+   "purpose": 6,
+   "praise": 6
+  },
+  "Lost in Conversation": {
+   "sents": 24,
+   "words": 647,
+   "mean": 27.0,
+   "max": 56,
+   "short": 0,
+   "long": 17,
+   "signpost": 8,
+   "purpose": 0,
+   "praise": 4
+  },
+  "How much memorize": {
+   "sents": 27,
+   "words": 666,
+   "mean": 24.7,
+   "max": 44,
+   "short": 0,
+   "long": 7,
+   "signpost": 30,
+   "purpose": 11,
+   "praise": 4
+  },
+  "Evaluation Artifacts": {
+   "sents": 44,
+   "words": 1134,
+   "mean": 25.8,
+   "max": 44,
+   "short": 9,
+   "long": 20,
+   "signpost": 32,
+   "purpose": 5,
+   "praise": 5
+  },
+  "Roll the dice": {
+   "sents": 51,
+   "words": 1209,
+   "mean": 23.7,
+   "max": 51,
+   "short": 14,
+   "long": 10,
+   "signpost": 18,
+   "purpose": 0,
+   "praise": 12
+  },
+  "VGGT": {
+   "sents": 28,
+   "words": 654,
+   "mean": 23.4,
+   "max": 50,
+   "short": 11,
+   "long": 14,
+   "signpost": 18,
+   "purpose": 4,
+   "praise": 25
+  },
+  "D4RT": {
+   "sents": 17,
+   "words": 312,
+   "mean": 18.4,
+   "max": 32,
+   "short": 6,
+   "long": 0,
+   "signpost": 18,
+   "purpose": 0,
+   "praise": 18
+  },
+  "Motion Attribution": {
+   "sents": 27,
+   "words": 463,
+   "mean": 17.1,
+   "max": 44,
+   "short": 30,
+   "long": 11,
+   "signpost": 4,
+   "purpose": 0,
+   "praise": 0
+  },
+  "Why Diffusion": {
+   "sents": 60,
+   "words": 1649,
+   "mean": 27.5,
+   "max": 57,
+   "short": 8,
+   "long": 23,
+   "signpost": 10,
+   "purpose": 2,
+   "praise": 7
+  },
+  "Superposition": {
+   "sents": 30,
+   "words": 681,
+   "mean": 22.7,
+   "max": 51,
+   "short": 27,
+   "long": 10,
+   "signpost": 13,
+   "purpose": 3,
+   "praise": 13
+  },
+  "1000 Layers": {
+   "sents": 25,
+   "words": 585,
+   "mean": 23.4,
+   "max": 45,
+   "short": 12,
+   "long": 16,
+   "signpost": 16,
+   "purpose": 0,
+   "praise": 8
+  }
+ }
+}

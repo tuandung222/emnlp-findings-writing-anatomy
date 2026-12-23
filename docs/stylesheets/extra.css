@@ -1,0 +1,94 @@
+:root {
+  --rhythm-short: #e8590c;
+  --rhythm-mid: #8fa8a4;
+  --rhythm-long: #0b7a6b;
+}
+[data-md-color-scheme="slate"] {
+  --rhythm-short: #ff922b;
+  --rhythm-mid: #5f7672;
+  --rhythm-long: #38d9b9;
+}
+/* Chữ: 17px, dòng khoảng 75-80 ký tự, tương phản đủ để đọc lâu */
+.md-typeset { font-size: .85rem; line-height: 1.75; }
+.md-typeset :is(p, ul, ol, blockquote, .admonition) { max-width: 32rem; }
+.md-typeset td p { max-width: none; }
+.md-typeset table:not([class]) { font-size: .77rem; line-height: 1.6; }
+
+.md-typeset :is(h1, h2, h3) { color: var(--md-default-fg-color); font-weight: 700; letter-spacing: 0; }
+.md-typeset h1 { font-size: 1.6rem; line-height: 1.3; }
+.md-typeset h2 { font-size: 1.2rem; margin-top: 2.2em; }
+.md-typeset h3 { font-size: 1rem; }
+
+/* Câu mẫu tiếng Anh: đứng thẳng, đậm màu, có nền để tách khỏi lời giảng */
+.md-typeset blockquote {
+  color: var(--md-default-fg-color);
+  background: var(--md-code-bg-color);
+  padding: .4rem .9rem;
+}
+[dir] .md-typeset blockquote { border-color: var(--rhythm-long); }
+.md-typeset blockquote em { font-style: normal; }
+.md-typeset blockquote > :first-child { margin-top: 0; }
+.md-typeset blockquote > :last-child { margin-bottom: 0; }
+
+.md-typeset table:not([class]) th { min-width: 0; white-space: nowrap; }
+.md-typeset table:not([class]) tr:has(> :nth-child(6)) > * { white-space: normal; padding-inline: .6em; }
+.md-typeset a:not(.headerlink) { color: var(--rhythm-long); }
+.md-typeset a:not(.headerlink):hover { color: var(--md-accent-fg-color); }
+
+.rhythm { overflow-x: auto; margin: 1.2em 0; }
+.rhythm svg { display: block; height: auto; max-width: none; }
+.r-short { fill: var(--rhythm-short); }
+.r-mid { fill: var(--rhythm-mid); }
+.r-long { fill: var(--rhythm-long); }
+.r-label { fill: var(--md-default-fg-color--light); font-size: 11px; }
+
+.key { display: inline-block; width: .7em; height: .7em; border-radius: 2px; }
+.key-short { background: var(--rhythm-short); }
+.key-mid { background: var(--rhythm-mid); }
+.key-long { background: var(--rhythm-long); }
+
+/* Khối phân tích từng câu: câu gốc trước, lời bình sau */
+.cau { max-width: 34rem; margin: 1.6rem 0; }
+.md-typeset .cau p { margin: .45rem 0; }
+.md-typeset .cau .nhan { color: var(--rhythm-long); }
+.md-typeset .cau .nhan small { color: var(--md-default-fg-color--light); margin-left: .3em; }
+.md-typeset .cau blockquote { font-size: .92rem; line-height: 1.7; margin: .3rem 0 .6rem; }
+.md-typeset .cau blockquote em, .md-typeset .cau blockquote i { font-style: italic; }
+.md-typeset .so { color: var(--rhythm-long); font-size: .8em; margin-right: .25em; }
+.md-typeset mark { background: #ffe8a3; color: inherit; padding: .05em .15em; border-radius: 3px; }
+[data-md-color-scheme="slate"] .md-typeset mark { background: #5c4a12; }
+.md-typeset .dongmau { font-size: .8rem; }
+.md-typeset .mau { background: var(--rhythm-long); color: #fff; font-size: .68rem; font-weight: 700; padding: .12em .5em; border-radius: 3px; margin-right: .35em; }
+[data-md-color-scheme="slate"] .md-typeset .mau { color: #10201d; }
+.md-typeset .admonition, .md-typeset details { font-size: .8rem; max-width: 34rem; }
+
+/* Mạch câu trong một đoạn introduction */
+.md-typeset ul.mach { list-style: none; margin: .5rem 0 .7rem; padding: .5rem .9rem; border-left: .2rem solid var(--rhythm-long); background: var(--md-code-bg-color); }
+.md-typeset ul.mach li { display: flex; gap: .6rem; margin: .15rem 0; }
+.md-typeset ul.mach li b { flex: none; min-width: 1.6rem; color: var(--rhythm-long); }
+
+/* Bản gốc trên arXiv, chỉ tải khi bấm */
+.md-typeset button.goc { font: inherit; font-size: .72rem; font-weight: 600; color: var(--md-typeset-a-color); border: .05rem solid currentColor; border-radius: .15rem; padding: .2rem .6rem; cursor: pointer; }
+.md-typeset button.goc:hover, .md-typeset button.goc:focus-visible { background: var(--md-code-bg-color); }
+.md-typeset iframe.goc { display: block; width: 100%; height: 22rem; margin: .5rem 0; border: .05rem solid var(--md-default-fg-color--lighter); background: #fff; }
+
+/* Ô viết ở trang thử thách */
+.md-typeset textarea.viet { display: block; width: 100%; max-width: 34rem; box-sizing: border-box; font: inherit; line-height: 1.6; color: var(--md-typeset-color); background: var(--md-default-bg-color); border: .05rem solid var(--md-default-fg-color--light); border-radius: .15rem; padding: .5rem .7rem; resize: vertical; }
+.md-typeset textarea.viet:focus { outline: .1rem solid var(--rhythm-long); }
+.md-typeset .dem { display: block; margin: .2rem 0 .8rem; color: var(--md-default-fg-color--light); }
+
+/* Số từ trên cột nhịp câu */
+.r-num { fill: var(--md-default-fg-color--light); font-size: 9px; }
+
+/* Dải chấm: 13 paper đoạt giải (xám) và EDWARD-NMT (nổi) */
+.s-title { fill: var(--md-default-fg-color); font-size: 13px; font-weight: 600; }
+.s-axis { stroke: var(--md-default-fg-color--lighter); stroke-width: 1; }
+.s-dot { fill: var(--rhythm-mid); stroke: var(--md-default-bg-color); stroke-width: 2; }
+.s-me { fill: var(--rhythm-short); stroke: var(--md-default-bg-color); stroke-width: 2; }
+.s-val { fill: var(--md-default-fg-color); font-size: 12px; font-weight: 700; }
+.key-dot { border-radius: 50%; }
+
+/* Nhảy tới một câu thì nhãn không bị thanh đầu trang che */
+.md-typeset .nhan { scroll-margin-top: 5.5rem; }
+
+.md-typeset .admonition-title { max-width: none; }
