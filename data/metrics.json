@@ -11,15 +11,15 @@
  ],
  "intro": [
   [
-   26,
-   26
+   24,
+   25
   ],
   [
    10,
-   10,
+   9,
+   12,
+   17,
    13,
-   18,
-   14,
    17
   ],
   [
@@ -29,9 +29,9 @@
    28
   ],
   [
-   20,
    17,
-   27,
+   17,
+   26,
    6
   ],
   [
@@ -51,47 +51,59 @@
    "mean": 25.6,
    "max": 48,
    "short": 0,
-   "long": 29
+   "long": 29,
+   "praise": 4,
+   "praise_per_1000": 22
   },
   "Introduction": {
    "sents": 19,
-   "words": 385,
-   "mean": 20.3,
+   "words": 374,
+   "mean": 19.7,
    "max": 30,
-   "short": 16,
-   "long": 0
+   "short": 21,
+   "long": 0,
+   "praise": 7,
+   "praise_per_1000": 19
   },
   "Related work": {
    "sents": 16,
-   "words": 333,
-   "mean": 20.8,
-   "max": 30,
+   "words": 321,
+   "mean": 20.1,
+   "max": 28,
    "short": 19,
-   "long": 0
+   "long": 0,
+   "praise": 2,
+   "praise_per_1000": 6
   },
   "Phương pháp": {
    "sents": 59,
-   "words": 966,
-   "mean": 16.4,
+   "words": 957,
+   "mean": 16.2,
    "max": 48,
-   "short": 37,
-   "long": 2
+   "short": 39,
+   "long": 2,
+   "praise": 6,
+   "praise_per_1000": 6
   },
   "Thiết lập": {
    "sents": 26,
-   "words": 429,
-   "mean": 16.5,
-   "max": 68,
+   "words": 424,
+   "mean": 16.3,
+   "max": 66,
    "short": 38,
-   "long": 4
+   "long": 4,
+   "praise": 2,
+   "praise_per_1000": 5
   },
   "Kết quả": {
    "sents": 50,
-   "words": 998,
-   "mean": 20.0,
+   "words": 997,
+   "mean": 19.9,
    "max": 41,
    "short": 18,
-   "long": 8
+   "long": 8,
+   "praise": 17,
+   "praise_per_1000": 17
   },
   "Kết luận": {
    "sents": 6,
@@ -99,7 +111,9 @@
    "mean": 19.7,
    "max": 26,
    "short": 0,
-   "long": 0
+   "long": 0,
+   "praise": 4,
+   "praise_per_1000": 34
   },
   "Hạn chế": {
    "sents": 8,
@@ -107,31 +121,37 @@
    "mean": 21.1,
    "max": 28,
    "short": 0,
-   "long": 0
+   "long": 0,
+   "praise": 2,
+   "praise_per_1000": 12
   },
   "Phụ lục A": {
    "sents": 67,
-   "words": 1152,
-   "mean": 17.2,
+   "words": 1146,
+   "mean": 17.1,
    "max": 41,
-   "short": 37,
-   "long": 6
+   "short": 39,
+   "long": 6,
+   "praise": 4,
+   "praise_per_1000": 3
   },
   "Phụ lục B": {
    "sents": 61,
-   "words": 1372,
-   "mean": 22.5,
-   "max": 71,
+   "words": 1369,
+   "mean": 22.4,
+   "max": 70,
    "short": 20,
-   "long": 8
+   "long": 8,
+   "praise": 16,
+   "praise_per_1000": 12
   }
  },
  "intro_style": {
   "sents": 19,
-  "words": 385,
-  "mean": 20.3,
+  "words": 374,
+  "mean": 19.7,
   "max": 30,
-  "short": 16,
+  "short": 21,
   "long": 0,
   "signpost": 58,
   "purpose": 16,
@@ -140,31 +160,31 @@
  "award_intros": {
   "Safety Alignment": {
    "sents": 27,
-   "words": 696,
-   "mean": 25.8,
+   "words": 689,
+   "mean": 25.5,
    "max": 47,
    "short": 7,
-   "long": 26,
+   "long": 22,
    "signpost": 41,
    "purpose": 7,
    "praise": 7
   },
   "Does RL Really": {
    "sents": 39,
-   "words": 925,
-   "mean": 23.7,
+   "words": 915,
+   "mean": 23.5,
    "max": 43,
    "short": 13,
-   "long": 15,
+   "long": 13,
    "signpost": 23,
    "purpose": 8,
    "praise": 18
   },
   "Flexibility Trap": {
    "sents": 35,
-   "words": 742,
-   "mean": 21.2,
-   "max": 39,
+   "words": 731,
+   "mean": 20.9,
+   "max": 38,
    "short": 14,
    "long": 3,
    "signpost": 17,
@@ -173,19 +193,19 @@
   },
   "Lost in Conversation": {
    "sents": 24,
-   "words": 647,
-   "mean": 27.0,
+   "words": 643,
+   "mean": 26.8,
    "max": 56,
    "short": 0,
-   "long": 17,
+   "long": 12,
    "signpost": 8,
    "purpose": 0,
    "praise": 4
   },
   "How much memorize": {
    "sents": 27,
-   "words": 666,
-   "mean": 24.7,
+   "words": 662,
+   "mean": 24.5,
    "max": 44,
    "short": 0,
    "long": 7,
@@ -195,21 +215,21 @@
   },
   "Evaluation Artifacts": {
    "sents": 44,
-   "words": 1134,
-   "mean": 25.8,
+   "words": 1128,
+   "mean": 25.6,
    "max": 44,
    "short": 9,
-   "long": 20,
+   "long": 18,
    "signpost": 32,
    "purpose": 5,
    "praise": 5
   },
   "Roll the dice": {
    "sents": 51,
-   "words": 1209,
-   "mean": 23.7,
+   "words": 1195,
+   "mean": 23.4,
    "max": 51,
-   "short": 14,
+   "short": 16,
    "long": 10,
    "signpost": 18,
    "purpose": 0,
@@ -217,8 +237,8 @@
   },
   "VGGT": {
    "sents": 28,
-   "words": 654,
-   "mean": 23.4,
+   "words": 645,
+   "mean": 23.0,
    "max": 50,
    "short": 11,
    "long": 14,
@@ -239,8 +259,8 @@
   },
   "Motion Attribution": {
    "sents": 27,
-   "words": 463,
-   "mean": 17.1,
+   "words": 458,
+   "mean": 17.0,
    "max": 44,
    "short": 30,
    "long": 11,
@@ -250,9 +270,9 @@
   },
   "Why Diffusion": {
    "sents": 60,
-   "words": 1649,
-   "mean": 27.5,
-   "max": 57,
+   "words": 1622,
+   "mean": 27.0,
+   "max": 56,
    "short": 8,
    "long": 23,
    "signpost": 10,
@@ -261,8 +281,8 @@
   },
   "Superposition": {
    "sents": 30,
-   "words": 681,
-   "mean": 22.7,
+   "words": 670,
+   "mean": 22.3,
    "max": 51,
    "short": 27,
    "long": 10,
@@ -272,11 +292,11 @@
   },
   "1000 Layers": {
    "sents": 25,
-   "words": 585,
-   "mean": 23.4,
+   "words": 569,
+   "mean": 22.8,
    "max": 45,
    "short": 12,
-   "long": 16,
+   "long": 12,
    "signpost": 16,
    "purpose": 0,
    "praise": 8

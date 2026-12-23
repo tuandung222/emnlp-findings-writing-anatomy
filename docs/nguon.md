@@ -9,22 +9,22 @@
 - **Bản dùng để phân tích:** [arXiv:2610.32115v1](https://arxiv.org/abs/2610.32115v1), 23/10/2026
 - **Giấy phép:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-Trang này độc lập, không do các tác giả của paper viết hay duyệt.
+Trang này độc lập với các tác giả của paper. Họ không viết và cũng không duyệt nội dung ở đây.
 
-## Phần nào của ai
+## Quyền tác giả
 
-| Nội dung | Của ai |
+| Nội dung | Tác giả |
 |---|---|
 | Abstract trích nguyên văn | Các tác giả EDWARD-NMT. Phần tô vàng do trang này thêm |
 | Introduction, hình, bảng hiện ra khi bấm nút | Các tác giả EDWARD-NMT, arXiv phục vụ trực tiếp |
 | Lời phân tích, bảng đối chiếu, biểu đồ | Trang này, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Câu gợi ý sửa, khung, ví dụ TIDE-Cache | Trang này tự viết. Số trong ví dụ TIDE-Cache là bịa |
+| Câu gợi ý sửa, khung, ví dụ TIDE-Cache | Trang này tự viết. TIDE-Cache là ví dụ giả định, số liệu chỉ để minh họa |
 
-## 13 paper để so sánh
+## Số liệu của 13 paper so sánh
 
 Số đo của 13 paper đoạt giải 2025-2026 lấy từ bản HTML trên arXiv. Repo này chỉ lưu số đo, không lưu nội dung. Danh sách, tác giả và giấy phép từng bài: [repo trước](https://tuandung222.github.io/paper-opening-anatomy/nguon/).
 
-## Đo lại
+## Cách chạy lại phép đo
 
 ```bash
 python3 scripts/measure.py

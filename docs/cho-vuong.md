@@ -1,86 +1,85 @@
-# Chỗ còn vướng
+# Điểm cần cải thiện
 
-Bài dễ theo nhờ **cấu trúc**. Ở mức **câu và từ**, bài vẫn có những chỗ không nên bắt chước. Các nhận xét dưới đây là về cách viết. Câu gợi ý do trang này tự viết, số lấy từ các bảng của paper.
+Bài có bố cục tốt, nhưng vẫn có những chỗ không nên bắt chước. Các nhận xét dưới đây chỉ nói về cách viết. Câu gợi ý do trang này tự viết, số lấy từ các bảng của paper.
 
-## 1. Abstract và introduction không có số kết quả { #khong-co-so }
+## 1. Thiếu số liệu trong abstract và introduction { #khong-co-so }
 
-Trong 26 câu của hai phần này, không câu nào nói phương pháp hơn bao nhiêu. Người đọc gặp *strong*, *highly capable*, *improved*, nhưng phải đến mục 5 mới biết các từ đó nghĩa là gì.
+Trong 26 câu của hai phần này, không câu nào cho biết phương pháp hơn bao nhiêu. Các từ *strong*, *highly capable*, *improved* chỉ rõ nghĩa khi đọc tới mục 5.
 
-Đây là điểm đáng sửa nhất, vì số đã có sẵn trong [Bảng 3](https://arxiv.org/html/2610.32115v1#S5.T3).
+Theo tôi, đây là điểm đáng sửa nhất, vì số đã có trong [Bảng 3](https://arxiv.org/html/2610.32115v1#S5.T3).
 
-| Thay vì nói | Có thể viết |
+| Ý trong bài | Có thể viết |
 |---|---|
-| Cỡ lớn đạt kết quả mạnh | With 161M active parameters instead of 210M, the full model gains 0.62 BLEU over Transformer Big on the multi-domain benchmark. |
-| Cỡ nhỏ vẫn rất tốt | The smallest variant activates 57M parameters and still gains 0.49 BLEU over the 61M Transformer Base. |
+| Bản đầy đủ đạt kết quả mạnh | With 161M active parameters instead of 210M, the full model gains 0.62 BLEU over Transformer Big on the multi-domain benchmark. |
+| Bản nhỏ vẫn tốt | The smallest variant activates 57M parameters and still gains 0.49 BLEU over the 61M Transformer Base. |
 
-## 2. Từ khen nhiều nhất ở chỗ ít bằng chứng nhất { #tu-khen }
+Các số tham số trên là số được kích hoạt, chưa phải tổng số tham số phải lưu. Xem [lưu ý ở trang Abstract](abstract.md#goi-y).
 
-Số từ khen trên mỗi 1.000 từ:
+## 2. Dùng nhiều từ khen { #tu-khen }
 
-| Kết luận | Abstract | Introduction | Kết quả | Phương pháp |
-|--:|--:|--:|--:|--:|
-| 34 | 22 | 18 | 17 | 6 |
+--8<-- "tu-khen.md"
 
-Phần phương pháp khen ít hơn hẳn, và đó cũng là một trong hai phần có câu gọn nhất. Cả bài có *highly* 15 lần, *robust* 12 lần, *seamless/seamlessly* 6 lần.
+Mật độ cao nhất là ở kết luận và abstract. Cả hai phần đều ngắn, nên bốn từ khen đã đủ làm tỉ lệ tăng cao. Tính theo số lượng thì phần kết quả nhiều nhất.
 
-Phép thử nhanh: xóa từ khen đi, nghĩa có đổi không? Với *seamlessly extracted* thì không. Với *without any retraining* thì có. Giữ cụm sau, bỏ cụm trước.
+Trong cả bài, *highly* xuất hiện 15 lần, *robust* và các dạng của nó 12 lần, *seamless* và *seamlessly* 6 lần.
 
-## 3. Ba hay bốn phần mới? { #ba-hay-bon }
+Có thể thử xóa từ khen xem nghĩa có đổi không. Bỏ *seamlessly* trong *seamlessly extracted* thì nghĩa không đổi. Bỏ *without any retraining* thì mất thông tin.
 
-Abstract và phần phương pháp đều đếm *ba* phần mới. Nhưng bài còn phần thứ tư, chuyên gia dùng chung theo hướng dịch (DASE), được giới thiệu ở mục 3 bằng chữ *Additionally*.
+## 3. DASE không được giới thiệu từ đầu { #ba-hay-bon }
 
-Người đọc vướng vì hai lẽ:
+Abstract và phần phương pháp đều nói có *ba* phần mới. Bài còn một phần nữa là expert dùng chung theo hướng dịch (DASE). Phần này có một đoạn ở related work và một mục riêng ở phương pháp, nhưng không có trong tên bài, abstract hay introduction.
 
-- **Nó có vẻ quan trọng.** Theo [Bảng 7](https://arxiv.org/html/2610.32115v1#S5.T7), có DASE thì cỡ XL tăng khoảng 1,0 BLEU so với không có chuyên gia dùng chung. Đó là mức tăng lớn nhất cho một thành phần trong các bảng ablation trên benchmark này.
-- **Danh sách ba phần bị đổi thành viên.** Câu 2 của kết luận kể ba thứ: chuyên gia co giãn, bộ định tuyến và *DASE*. Nhất quán kép sang câu sau.
+Có hai điều dễ gây thắc mắc:
 
-Có thể gỡ bằng một câu trong introduction:
+- **DASE đóng góp đáng kể.** Theo [Bảng 7](https://arxiv.org/html/2610.32115v1#S5.T7), cỡ XL có DASE cao hơn khoảng 1,0 BLEU so với khi không có expert dùng chung.
+- **Kết luận liệt kê khác.** Câu 2 của kết luận nêu ba thứ: expert co giãn, router và *DASE*. Dual-consistency được nói ở câu sau.
+
+Một câu trong introduction có thể làm rõ:
 
 > These three parts sit on top of a shared expert that is conditioned on the translation direction (Section 3.5).
 
-## 4. Một thứ, nhiều tên { #nhieu-ten }
+## 4. Tên gọi chưa thống nhất { #nhieu-ten }
 
-| Thứ được nói tới | Các tên trong bài |
+| Khái niệm | Các tên trong bài |
 |---|---|
-| Mạng cắt ra | *sub-network, variant, capacity view, nested width* |
-| Cỡ lớn nhất | *full-capacity, full model, XL, flagship* |
-| Cỡ nhỏ nhất | *smallest variant, most compact, highly compressed, S* |
+| Mạng con được cắt ra | *sub-network, variant, capacity view* |
+| Bản lớn nhất | *full-capacity, full model, XL* |
+| Bản nhỏ nhất | *smallest variant, most compact, S* |
 
-Mỗi tên đều hiểu được, nhưng người đọc phải tự xác nhận chúng là một. Chỗ dễ nhầm nhất là *flagship capacity* trong đoạn chọn hàm mất mát: con số kèm theo lại là của cỡ **L**, không phải XL.
+Trong đoạn chọn loss, cụm *flagship capacity* dễ hiểu là bản lớn nhất, nhưng con số đi kèm là của cỡ **L**.
 
-**Cách gỡ:** chốt một tên cho mỗi thứ ở mục 4.2 (nơi định nghĩa S, M, L, XL) rồi dùng đúng tên đó tới hết bài.
+**Gợi ý:** chọn một tên cho mỗi khái niệm ở mục 4.2, nơi định nghĩa S, M, L, XL, rồi dùng tên đó tới hết bài.
 
-## 5. Mức khẳng định thay đổi giữa các phần { #muc-khang-dinh }
+## 5. Mức khẳng định chưa thống nhất { #muc-khang-dinh }
 
-So với các MoE khác, abstract và kết luận nói *matches or exceeds*, còn introduction nói *matches*. Các bảng kết quả thì cho thấy điểm trung bình của cỡ XL cao hơn các MoE được so. Người đọc kỹ sẽ hỏi: ngang hay hơn?
+Khi so với các MoE khác, abstract và kết luận viết *matches or exceeds*, còn introduction viết *matches*. Trong các bảng kết quả, điểm trung bình của cỡ XL cao hơn các MoE được so.
 
-**Cách gỡ:** chọn một mức, dùng ở mọi nơi, và nói rõ trên bộ dữ liệu nào.
+**Gợi ý:** dùng cùng một mức khẳng định ở mọi phần, và nói rõ trên bộ dữ liệu nào.
 
-## 6. Chỗ người đọc kỹ sẽ khựng lại { #khung-lai }
+## 6. Thông tin chưa khớp giữa các phần { #khung-lai }
 
-Những chỗ dưới đây có thể chỉ do cách trình bày. Nhưng ai đọc chéo giữa các phần sẽ phải dừng để tự giải thích.
+Những chỗ dưới đây có thể chỉ do cách trình bày, hoặc do tôi hiểu chưa đúng ý tác giả. Người đọc kỹ sẽ cần thêm một câu giải thích.
 
-| Chỗ thứ nhất | Chỗ thứ hai | Người đọc sẽ hỏi |
+| Vị trí 1 | Vị trí 2 | Câu hỏi |
 |---|---|---|
-| Mục 5.1 gọi OPUS-16 là *massively multilingual* | Phần Hạn chế để việc mở rộng sang *massively multilingual* cho tương lai | Đã làm hay chưa? |
-| I4.2: hơn Transformer Big trên các benchmark | Bảng 3 để trống ô của Transformer Big ở OPUS-16 | Trên mấy benchmark? |
-| Mục 4.2: mạng có 8 tầng | Số OPUS-16 ở Bảng 3 trùng với dòng 6 tầng ở Bảng 12 | Bảng 3 dùng bản nào? |
-| Phụ lục A.2: thay *mọi* tầng feed-forward | Phụ lục A.7: *every other*, tức cách một tầng thay một | Làm lại theo cách nào? |
-| Bảng 5: cỡ S kích hoạt ít chuyên gia nhất | Bảng 14 và 25: cỡ S kích hoạt nhiều nhất | Cột nào đúng thứ tự? |
-| Mục 5.1 nói bản S nhanh hơn XL 2,2 lần | Phụ lục B.1: bản S chậm hơn Transformer Base khi chạy từng câu trên CPU | Sao không nói ở thân bài? |
+| Mục 5.1: các mạng con đều hơn Transformer Big và mBART | Bảng 2: mBART cao hơn mọi bản ở chiều Việt-Anh. Bảng 3: bản S và M thấp hơn Transformer Big | Câu này đúng với những bản nào? |
+| Mục 5.1 gọi OPUS-16 là *massively multilingual* | Phần Hạn chế xem việc mở rộng sang *massively multilingual* là hướng tương lai | Hai chỗ có cùng nghĩa không? |
+| I4.2: hơn Transformer Big trên các benchmark | Bảng 3 không có số của Transformer Big ở OPUS-16 | Trên những benchmark nào? |
+| Mục 4.2: mạng có 8 tầng | Số OPUS-16 ở Bảng 3 trùng với bản 6 tầng ở Bảng 12 | Bảng 3 dùng bản nào? |
+| Phụ lục A.2: thay mọi tầng feed-forward | Phụ lục A.7: *every other*, tức cứ hai tầng thay một | Cách nào đúng? |
+| Bảng 5: S dùng ít expert nhất trong bốn cỡ | Bảng 14 và Bảng 25: S dùng nhiều nhất | Thứ tự nào đúng? |
+| Mục 5.1: bản S nhanh hơn XL 2,2 lần | Phụ lục B.1: bản S chậm hơn Transformer Base khi chạy từng câu trên CPU | Hai ý không mâu thuẫn, và mục 5.1 có dẫn tới Bảng 11. Có nên nói thẳng ở mục 5.1? |
 
-**Cách gỡ:** trước khi nộp, dành một buổi chỉ để đọc chéo. Mỗi con số và mỗi khẳng định xuất hiện hai lần thì đặt cạnh nhau mà so.
+**Gợi ý:** trước khi nộp, đặt cạnh nhau các con số và khẳng định xuất hiện từ hai lần trở lên để so.
 
-## 7. Không có ví dụ nào { #vi-du }
+## 7. Thiếu ví dụ cụ thể { #vi-du }
 
-Bài vài lần nói tới độ khó của token, nhưng không cho xem token nào dễ, token nào khó. Một ví dụ sẽ giúp nhiều hơn một tính từ:
+Bài vài lần nói tới độ khó của token nhưng không cho ví dụ token nào dễ, token nào khó. Có thể thêm một câu như:
 
 > A comma and a rare medical term cost the same under top-k routing, although only one of them is hard to translate.
 
-Ví dụ trên do trang này nghĩ ra để minh họa cách viết. Paper không báo cáo bộ định tuyến xử lý hai loại token đó ra sao.
+Đây là ví dụ minh họa của trang này. Paper không báo cáo router xử lý hai loại token đó ra sao.
 
-## Vậy sao bài vẫn dễ đọc?
+## Nhận xét chung
 
-Vì các lỗi trên nằm ở **từ và câu**, còn thứ giữ người đọc là **thứ tự ý**. Từ khen thừa làm người đọc chậm lại một chút. Đặt sai thứ tự vấn đề và lời giải thì người đọc lạc hẳn.
-
-Nếu chỉ có thời gian sửa một thứ trong bản nháp, hãy sửa thứ tự trước, từ ngữ sau.
+Các điểm trên không làm thay đổi thứ tự trình bày: vấn đề, lời giải, kết quả. Theo tôi, đó là lý do bài vẫn dễ đọc. Khi sửa bản nháp, nên xem lại thứ tự ý trước, rồi mới tới số liệu và từ ngữ.

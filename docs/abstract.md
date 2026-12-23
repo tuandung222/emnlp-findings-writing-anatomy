@@ -1,28 +1,28 @@
-# Abstract, từng câu
+# Phân tích abstract
 
-Bảy câu, 179 từ. Đọc một mạch trước, rồi xem từng câu.
+Bảy câu, 179 từ. Bạn nên đọc cả đoạn trước, rồi xem từng câu.
 
-??? quote "Đọc cả abstract một mạch"
+??? quote "Đọc cả abstract"
     Sparse Mixture-of-Experts (MoE) is a powerful paradigm for scaling Neural Machine Translation (NMT) and managing language heterogeneity. However, practical limitations hinder its deployment on resource-constrained devices: the entire expert pool must remain in memory, and the per-token compute budget is statically fixed during training by rigid top-k routing. We introduce EDWARD-NMT (Elastic Dimensions With Adaptive Routing and Dual-consistency for NMT), a novel MoE encoder-decoder architecture designed for a “train once, deploy anywhere” paradigm that exposes a family of deployable sub-networks at inference time. EDWARD-NMT integrates three key innovations: (i) Matryoshka-style elastic dimensions to flexibly reduce the memory footprint; (ii) an adaptive sigmoid router with a learned, task-conditioned threshold, allowing each token to dynamically determine its active expert count; and (iii) a dual-consistency objective to maximize the performance of the extracted sub-networks. Extensive experiments on PhoMT (En↔Vi), WMT-14 (En↔De), multilingual OPUS-16, and a multi-domain De↔En benchmark validate our approach. The full-capacity architecture matches or exceeds strong MoE baselines with improved parameter efficiency. Furthermore, the sub-networks seamlessly extracted from a single checkpoint consistently outperform comparably sized dense Transformers without any retraining.
 
-## Nhịp câu
+## Độ dài câu
 
 --8<-- "nhip-abstract.html"
 
-Câu dài dần đến A4 rồi tụt hẳn. Phần **giải thích** được dùng câu dài, phần **kết quả** được dùng câu ngắn. Người đọc gắng sức ở giữa, rồi được nghỉ ở cuối.
+Câu dài dần đến A4 rồi ngắn lại. Phần giải thích phương pháp dùng câu dài, phần kết quả dùng câu ngắn.
 
-## Từng câu
+## Phân tích từng câu
 
 <div class="cau" markdown>
 
-**A1** Khen thứ sắp bị chỉ ra lỗi <small>17 từ</small>
+**A1** Giới thiệu hướng nghiên cứu <small>17 từ</small>
 { .nhan #a1 }
 
 > Sparse Mixture-of-Experts (MoE) ==is a powerful paradigm for== scaling Neural Machine Translation (NMT) and managing language heterogeneity.
 
-Một câu làm ba việc: giới thiệu nhân vật chính (MoE), nói nó dùng để làm gì, và cài hai chữ viết tắt sẽ dùng suốt bài. Lời khen *powerful* có ích: nếu MoE không đáng dùng thì chẳng ai cần đọc cách sửa nó.
+Câu này nói bài viết về cái gì (MoE), dùng để làm gì (mở rộng mô hình dịch, xử lý nhiều ngôn ngữ khác nhau), và đặt sẵn hai chữ viết tắt MoE, NMT.
 
-Câu mở ngay ở MoE, không vòng qua lịch sử dịch máy. Độc giả của bài đã biết phần đó.
+Lời khen *powerful* có lý do: phải thấy MoE đáng dùng thì mới thấy việc sửa nó là đáng làm. Bài cũng vào thẳng MoE mà không kể lịch sử dịch máy.
 
 <span class="mau">Mẫu</span> [Approach] is a powerful paradigm for [goal 1] and [goal 2].
 { .dongmau }
@@ -31,16 +31,17 @@ Câu mở ngay ở MoE, không vòng qua lịch sử dịch máy. Độc giả c
 
 <div class="cau" markdown>
 
-**A2** Hai vấn đề, đặt sau dấu hai chấm <small>31 từ</small>
+**A2** Nêu hai vấn đề <small>31 từ</small>
 { .nhan #a2 }
 
 > ==However, practical limitations hinder== its deployment on resource-constrained devices==:== the ==entire== expert pool must remain in memory, and the per-token compute budget is ==statically fixed== during training by ==rigid== top-k routing.
 
-**Câu quan trọng nhất abstract.** Mọi thứ phía sau đều trả lời câu này.
+Phần trước dấu hai chấm nêu nhận định chung: MoE khó chạy trên thiết bị yếu. Phần sau dấu hai chấm nêu hai lý do, mỗi lý do là một mệnh đề có chủ ngữ riêng:
 
-- Trước dấu hai chấm là nhận định. Sau dấu hai chấm là hai bằng chứng. Người đọc biết trước mình sắp được xem *cái gì*, nên 31 từ vẫn nhẹ.
-- Mỗi vấn đề là một mệnh đề có chủ ngữ riêng: *the expert pool* (bộ nhớ) và *the compute budget* (tính toán). Đếm được ngay: có hai.
-- Ba từ *entire*, *statically*, *rigid* cùng vẽ một hình: thứ này bị cứng. Lời giải ở A4 sẽ dùng đúng các từ trái nghĩa.
+- **bộ nhớ:** phải giữ toàn bộ expert trong bộ nhớ;
+- **tính toán:** lượng tính cho mỗi token bị cố định từ lúc huấn luyện.
+
+Ba từ *entire*, *statically*, *rigid* đều nhấn vào chỗ không thay đổi được. A4 sẽ dùng các từ trái nghĩa với chúng.
 
 <span class="mau">Mẫu</span> However, practical limitations hinder [use]: [limit 1], and [limit 2].
 { .dongmau }
@@ -49,45 +50,41 @@ Câu mở ngay ở MoE, không vòng qua lịch sử dịch máy. Độc giả c
 
 <div class="cau" markdown>
 
-**A3** Tên, loại, lời hứa <small>35 từ</small>
+**A3** Tên phương pháp và lợi ích chính <small>35 từ</small>
 { .nhan #a3 }
 
 > ==We introduce== EDWARD-NMT (==E==lastic ==D==imensions ==W==ith ==A==daptive ==R==outing and ==D==ual-consistency for NMT), a novel MoE encoder-decoder architecture designed for a ==“train once, deploy anywhere”== paradigm that exposes a family of deployable sub-networks at inference time.
 
-Câu này trả lời ba câu hỏi theo đúng thứ tự người đọc sẽ hỏi: *tên gì, là loại gì, làm được gì*.
+Câu đi theo thứ tự: tên gì, thuộc loại nào, làm được gì.
 
-- **Cái tên là bản tóm tắt.** Ba cụm trong ngoặc chính là ba đóng góp, đúng thứ tự sẽ xuất hiện ở A4 và trong mục 3 của bài. Ở introduction, bài còn in đậm từng chữ cái đầu để người đọc thấy tên ghép từ đâu. *Edward* lại là tên người, cũng là tên tác giả đầu, nên dễ nhớ và dễ đọc thành tiếng.
-- **Khẩu hiệu bốn chữ.** *Train once, deploy anywhere* nói lợi ích bằng lời thường. Ai quên hết chi tiết vẫn nhớ câu này. Nó cũng gợi câu quen của giới phần mềm: *write once, run anywhere*.
+- **Tên đã tóm tắt phương pháp.** Ba cụm trong ngoặc là ba phần của bài, đúng thứ tự ở A4 và ở mục 3. Trong introduction, các chữ cái đầu còn được in đậm.
+- **Có một câu ngắn nói lợi ích.** *Train once, deploy anywhere* dễ hiểu ngay cả khi chưa biết kỹ thuật bên trong. Cách nói này gần với câu quen thuộc *write once, run anywhere* trong giới lập trình.
 
-Điểm trừ: *novel* không cho thêm thông tin. *We introduce* đã nói là mới.
+Từ *novel* có thể bỏ, vì *we introduce* đã cho biết đây là thứ mới.
 
-<span class="mau">Mẫu</span> We introduce [NAME] ([part 1], [part 2], and [part 3]), a [type of thing] designed for [promise in four words].
+<span class="mau">Mẫu</span> We introduce [NAME] ([part 1], [part 2], and [part 3]), a [type of thing] designed for [main benefit].
 { .dongmau }
 
 </div>
 
 <div class="cau" markdown>
 
-**A4** Ba phần, mỗi phần một việc <small>48 từ</small>
+**A4** Ba phần của phương pháp <small>48 từ</small>
 { .nhan #a4 }
 
 > EDWARD-NMT ==integrates three key innovations: (i)== Matryoshka-style ==elastic== dimensions ==to== flexibly reduce the memory footprint; ==(ii)== an ==adaptive== sigmoid router with a learned, task-conditioned threshold, ==allowing== each token to ==dynamically== determine its active expert count; and ==(iii)== a dual-consistency objective ==to== maximize the performance of the extracted sub-networks.
 
-Câu dài nhất abstract, nhưng vẫn dễ theo. Có ba lý do:
+Đây là câu dài nhất abstract, nhưng được chia sẵn thành ba phần dài 10, 20 và 13 từ. Từ *three* báo trước số lượng. Cả ba phần có cùng cấu trúc: tên kỹ thuật trước, tác dụng sau (*to...* hoặc *allowing...*).
 
-1. **Báo trước số lượng.** *Three* cho người đọc ba ô trống để điền.
-2. **Cắt bằng số và dấu chấm phẩy.** Ba mảnh dài 10, 20 và 13 từ. Mắt đọc ba câu ngắn, không phải một câu 48 từ.
-3. **Mảnh nào cũng cùng hình.** Tên kỹ thuật, rồi *to* hoặc *allowing*, rồi tác dụng.
+Hai phần đầu trả lời hai vấn đề ở A2:
 
-Đặt cạnh A2 thì thấy phép soi gương:
-
-| A2: bị cứng | A4: được làm mềm |
+| Vấn đề ở A2 | Lời giải ở A4 |
 |---|---|
 | *entire* expert pool, in **memory** | (i) *elastic* dimensions, reduce the **memory** footprint |
 | **compute** *statically fixed*, *rigid* routing | (ii) *adaptive* router, *dynamically* determine the expert count |
 | (không nhắc) | (iii) dual-consistency, giữ chất lượng cho mạng con |
 
-Phần (iii) không ứng với vấn đề nào ở A2. Nó sửa **hệ quả của chính (i)**: cắt nhỏ mạng thì dễ kém đi. Abstract không nói rõ điều này. Introduction thì có, ở [I3.4](introduction.md#i3).
+Phần (iii) không ứng với vấn đề nào ở A2. Nó cần thiết vì phần (i) cắt nhỏ mạng, mà mạng nhỏ hơn thì dễ dịch kém hơn. Abstract không giải thích điều này. Introduction có nói, ở [I3.4](introduction.md#i3).
 
 <span class="mau">Mẫu</span> [NAME] integrates three [parts]: (i) [part 1] to [fix limit 1]; (ii) [part 2], allowing [fix limit 2]; and (iii) [part 3] to [protect quality].
 { .dongmau }
@@ -101,63 +98,68 @@ Phần (iii) không ứng với vấn đề nào ở A2. Nó sửa **hệ quả 
 
 > ==Extensive experiments on== PhoMT (En↔Vi), WMT-14 (En↔De), multilingual OPUS-16, and a multi-domain De↔En benchmark ==validate our approach==.
 
-Phần có ích là bốn cái tên: người trong ngành biết ngay thí nghiệm rộng đến đâu (một cặp Anh-Việt, một cặp Anh-Đức, một bộ đa ngôn ngữ, một bộ đa lĩnh vực).
+Thông tin có ích là tên bốn bộ dữ liệu: một cặp Anh-Việt, một cặp Anh-Đức, một bộ đa ngôn ngữ, một bộ đa lĩnh vực.
 
-Phần yếu là khung câu. *Extensive experiments validate our approach* bài nào cũng viết được, và không nói **kết quả là gì**.
+Phần còn lại của câu khá chung chung. *Extensive experiments validate our approach* không cho biết kết quả là gì.
 
 </div>
 
 <div class="cau" markdown>
 
-**A6** Kết quả ở cỡ lớn nhất <small>13 từ</small>
+**A6** Kết quả của bản đầy đủ <small>13 từ</small>
 { .nhan #a6 }
 
 > ==The full-capacity architecture== matches or exceeds strong MoE baselines with improved parameter efficiency.
 
-Câu ngắn nhất abstract, đặt đúng chỗ kết quả. Chủ ngữ *the full-capacity architecture* báo rằng sẽ còn một câu nữa cho các cỡ nhỏ.
+Câu ngắn nhất abstract. Chủ ngữ *the full-capacity architecture* cho biết câu này chỉ nói về bản lớn nhất, bản nhỏ sẽ đến ở câu sau.
 
-*Matches or exceeds* là cách nói thận trọng: có chỗ ngang, có chỗ hơn. Nhưng *improved* thì thiếu số. Hơn bao nhiêu?
+*Matches or exceeds* là cách nói thận trọng, nhưng *improved* thì thiếu con số đi kèm.
 
 </div>
 
 <div class="cau" markdown>
 
-**A7** Kết quả ở cỡ nhỏ, và quay về lời hứa <small>18 từ</small>
+**A7** Kết quả của các bản nhỏ <small>18 từ</small>
 { .nhan #a7 }
 
 > Furthermore, ==the sub-networks== seamlessly extracted from ==a single checkpoint== consistently outperform ==comparably sized== dense Transformers ==without any retraining==.
 
-Câu kết khép vòng với A3. *A single checkpoint* là *train once* nói bằng từ kỹ thuật. *Without any retraining* là chỗ dừng cuối cùng, và là lý do để dùng phương pháp này.
+Câu cuối nhắc lại lợi ích ở A3 bằng từ cụ thể hơn: *a single checkpoint* và *without any retraining* chính là *train once*.
 
-*Comparably sized* đáng học: hai từ chặn luôn câu hỏi "so với mô hình cỡ nào?".
+*Comparably sized* cho biết so sánh được thực hiện giữa các mô hình cùng cỡ.
 
-A6 và A7 chia kết quả theo **cỡ lớn và cỡ nhỏ**, không theo từng bộ dữ liệu. Đó là cách chia khớp với câu chuyện, vì điểm bán hàng của bài là nhiều cỡ từ một lần huấn luyện.
+A6 và A7 chia kết quả theo **cỡ mô hình**, không theo từng bộ dữ liệu. Cách chia này hợp với bài, vì điểm chính của phương pháp là lấy được nhiều cỡ từ một lần huấn luyện.
 
 <span class="mau">Mẫu</span> [Small versions] from a single [model] outperform comparably sized [baseline] without any [extra step].
 { .dongmau }
 
 </div>
 
-## Nhìn cả abstract
+## Vai trò của từng câu
 
-| Câu | Việc | Người đọc lúc đó đang hỏi |
-|---|---|---|
-| A1 | Khen nhân vật chính | Bài về cái gì? |
-| A2 | Hai vấn đề | Có gì chưa ổn? |
-| A3 | Tên và lời hứa | Các bạn làm gì? |
-| A4 | Ba phần | Bằng cách nào? |
-| A5 | Phạm vi | Thử ở đâu? |
-| A6 | Kết quả cỡ lớn | Có tốt không? |
-| A7 | Kết quả cỡ nhỏ | Còn lời hứa ở A3 thì sao? |
+| Câu | Trả lời câu hỏi |
+|---|---|
+| A1 | Bài về cái gì? |
+| A2 | Có gì chưa ổn? |
+| A3 | Bài đề xuất gì? |
+| A4 | Làm bằng cách nào? |
+| A5 | Thử ở đâu? |
+| A6 | Bản đầy đủ tốt đến đâu? |
+| A7 | Các bản nhỏ tốt đến đâu? |
 
-Mỗi câu trả lời câu hỏi mà câu trước vừa gợi ra. Thử đưa A4 lên trước A2: ba kỹ thuật hiện ra khi người đọc chưa biết chúng dùng để sửa cái gì.
+Thứ tự này khó đảo. Ví dụ, nếu đưa A4 lên trước A2 thì ba kỹ thuật xuất hiện khi người đọc chưa biết chúng dùng để sửa cái gì.
 
-## Có thể tốt hơn ở đâu
+## Gợi ý cải thiện { #goi-y }
 
-**Cả abstract không có một con số kết quả nào**, dù trong bài có sẵn số đẹp. Đây là bản viết lại hai câu cuối, do trang này viết, dùng số ở [Bảng 3](https://arxiv.org/html/2610.32115v1#S5.T3) của paper:
+Abstract không có con số kết quả nào, dù trong bài có sẵn. Dưới đây là một cách viết lại A5, A6 và A7. Câu do trang này viết, số lấy từ [Bảng 3](https://arxiv.org/html/2610.32115v1#S5.T3) của paper:
 
 > <b class="so">A5-6</b> On a five-domain German-English benchmark, the full model beats Transformer Big by 0.62 BLEU while activating 161M parameters instead of 210M.
 >
 > <b class="so">A7</b> The smallest sub-network, cut from the same checkpoint, activates 57M parameters and still beats Transformer Base (61M) by 0.49 BLEU, with no retraining.
 
-Bản này dài hơn một chút nhưng người đọc biết **hơn bao nhiêu, so với ai, tốn bao nhiêu**. Các điểm khác nằm ở [Chỗ còn vướng](cho-vuong.md).
+Bản này cho biết hơn bao nhiêu và so với mô hình nào. Đổi lại, nó có hai điểm cần lưu ý:
+
+- Nó chỉ nói về một trong bốn bộ dữ liệu, và so với Transformer thường thay vì các MoE như câu A6 gốc.
+- 161M và 57M là số tham số **được kích hoạt**. Tính tổng, hai bản này lớn hơn mô hình được so: 294M so với 210M, và 74M so với 61M. Vì bộ nhớ là vấn đề đầu tiên của bài, khi viết thật nên nêu cả hai con số.
+
+Các điểm khác có ở trang [Điểm cần cải thiện](cho-vuong.md).

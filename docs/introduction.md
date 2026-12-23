@@ -1,109 +1,103 @@
-# Introduction, từng câu
+# Phân tích introduction
 
-Bốn đoạn và ba gạch đầu dòng, 385 từ. Phần này được viết theo một khuôn rất chặt, và đó là lý do nó dễ theo.
+Bốn đoạn và ba gạch đầu dòng, 374 từ.
 
-| Đoạn | Việc | Câu hỏi người đọc mang sang đoạn sau |
-|---|---|---|
-| [1](#i1) | Bài toán có thật, và đã có hướng giải | Vậy còn thiếu gì? |
-| [2](#i2) | Hướng đó có hai chỗ cứng | Sửa thế nào? |
-| [3](#i3) | Làm mềm từng chỗ, rồi giữ chất lượng | Có chạy được không? |
-| [4](#i4) | Có, ở cả cỡ lớn lẫn cỡ nhỏ | Tóm lại đóng góp gì? |
-| [Đóng góp](#dong-gop) | Một kiến trúc, một hàm mất mát, một bằng chứng | |
+| Đoạn | Nội dung |
+|---|---|
+| [1](#i1) | Bài toán, và vì sao MoE là hướng phù hợp |
+| [2](#i2) | Hai hạn chế của MoE |
+| [3](#i3) | Cách giải từng hạn chế |
+| [4](#i4) | Kết quả |
+| [Đóng góp](#dong-gop) | Kiến trúc, loss, kết quả thực nghiệm |
 
-## Nhịp câu
+## Độ dài câu
 
 --8<-- "nhip-intro.html"
 
-Không có cột nào ≥35 từ. Hai câu 10 từ đứng cạnh nhau ở đầu đoạn 2, đúng lúc vấn đề được nêu ra.
+Không có câu nào từ 35 từ trở lên. Đoạn 2 mở đầu bằng hai câu ngắn, 10 và 9 từ, để nêu vấn đề.
 
 !!! note "Cách đọc trang này"
-    Bấm **Mở bản gốc tại đây** để xem nguyên văn đoạn đó ngay cạnh phần phân tích. Phần dưới mỗi nút kể lại *việc* của từng câu bằng tiếng Việt, kèm vài từ khóa tiếng Anh.
+    Bấm **Mở bản gốc tại đây** để xem nguyên văn đoạn đó. Phần dưới mỗi nút tóm tắt từng câu bằng tiếng Việt, kèm vài từ khóa tiếng Anh.
 
-## Đoạn 1: Bài toán và hướng giải đã có { #i1 }
+## Đoạn 1: Bài toán { #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2610.32115v1#S1.p1">Mở bản gốc tại đây</button>
 
 <ul class="mach">
-<li><b>I1.1</b> <span>Dịch máy phải xử lý ngôn ngữ và lĩnh vực rất khác nhau, <em>vì</em> dữ liệu huấn luyện vốn trộn lẫn. (26 từ)</span></li>
-<li><b>I1.2</b> <span>MoE giải quyết việc đó: chia token cho từng chuyên gia, tăng sức chứa mà mỗi token vẫn tính ít. (26 từ)</span></li>
+<li><b>I1.1</b> <span>Dịch máy phải xử lý ngôn ngữ và lĩnh vực rất khác nhau, <em>vì</em> dữ liệu huấn luyện vốn trộn lẫn. (24 từ)</span></li>
+<li><b>I1.2</b> <span>MoE xử lý việc này bằng cách đưa mỗi token tới một số expert, nên mô hình lớn hơn mà lượng tính cho mỗi token vẫn vừa phải. (25 từ)</span></li>
 </ul>
 
-**Mở thấp hơn abstract một bậc.** Abstract mở ngay ở MoE. Introduction lùi lại một bước, mở ở *bài toán dịch máy*, rồi mới đưa MoE vào như một câu trả lời. Vẫn là một câu chuyện, chỉ thêm một bậc thang cho người chưa quen.
+**Mở đầu rộng hơn abstract.** Abstract mở bằng MoE. Introduction mở bằng bài toán dịch máy, rồi mới giới thiệu MoE như một hướng giải.
 
-**Mỗi câu tự mang theo lý do.** I1.1 có một vế *as...* (vì) ngay trong câu. Người đọc không phải hỏi "sao lại khó?", và tác giả không cần thêm câu thứ ba.
+**Nêu khó khăn kèm nguyên nhân.** I1.1 nêu khó khăn và giải thích nguyên nhân (*as...*) trong cùng một câu.
 
-**Cài sẵn từ sẽ dùng.** Cuối I1.2 nhắc tới *per-token computation* như một điểm mạnh của MoE. Sang đoạn 2, chính lượng tính toán cho mỗi token lại thành vấn đề thứ hai. Từ này đã quen nên người đọc không khựng.
+**Giới thiệu sớm một khái niệm quan trọng.** Cuối I1.2 nói tới *per-token computation* như một điểm mạnh của MoE. Ở đoạn 2, lượng tính cho mỗi token trở thành vấn đề thứ hai.
 
-Đoạn chỉ có hai câu. Bài không kể lịch sử, vì độc giả EMNLP không cần.
-
-## Đoạn 2: Hai chỗ cứng { #i2 }
+## Đoạn 2: Hai hạn chế { #i2 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2610.32115v1#S1.p2">Mở bản gốc tại đây</button>
 
 <ul class="mach">
-<li><b>I2.1</b> <span><em>Despite...</em> Tuy mạnh, MoE khó triển khai trên máy yếu. (10 từ, câu chủ đề)</span></li>
-<li><b>I2.2</b> <span><em>First,</em> phải giữ mọi chuyên gia trong bộ nhớ. (10 từ, vấn đề 1)</span></li>
-<li><b>I2.3</b> <span><em>While...</em> adapter gọn nhẹ có giúp, nhưng <em>vẫn</em> ra mô hình cố định cho từng phần cứng. (13 từ, chặn lối thoát 1)</span></li>
-<li><b>I2.4</b> <span><em>Second,</em> top-k cứng nhắc: token dễ hay khó đều tốn như nhau. (18 từ, vấn đề 2)</span></li>
-<li><b>I2.5</b> <span><em>Although...</em> tìm kiếm kiến trúc tự động có thể tạo mạng con, nhưng cần nhiều bước ngoại tuyến phức tạp. (14 từ, chặn lối thoát 2)</span></li>
-<li><b>I2.6</b> <span><em>Consequently,</em> chưa có khung nào chỉnh được cả bộ nhớ lẫn tính toán ngay lúc chạy. (17 từ, khoảng trống)</span></li>
+<li><b>I2.1</b> <span><em>Despite...</em> MoE đạt kết quả tốt nhưng khó triển khai trên thiết bị yếu. (10 từ, câu chủ đề)</span></li>
+<li><b>I2.2</b> <span><em>First,</em> phải giữ toàn bộ expert trong bộ nhớ. (9 từ, vấn đề 1)</span></li>
+<li><b>I2.3</b> <span><em>While...</em> adapter gọn nhẹ có giảm được phần này, nhưng mô hình thu được <em>vẫn</em> cố định và gắn với từng phần cứng. (12 từ, cách đã có 1)</span></li>
+<li><b>I2.4</b> <span><em>Second,</em> top-k dành cùng một lượng tính toán cho mọi token, dễ hay khó như nhau. (17 từ, vấn đề 2)</span></li>
+<li><b>I2.5</b> <span><em>Although...</em> Neural Architecture Search tạo được các mạng con khác nhau, nhưng cần nhiều bước chuẩn bị phức tạp. (13 từ, cách đã có 2)</span></li>
+<li><b>I2.6</b> <span><em>Consequently,</em> chưa có một khung chung để điều chỉnh cả bộ nhớ lẫn tính toán ngay lúc chạy. (17 từ, khoảng trống nghiên cứu)</span></li>
 </ul>
 
-**Đây là đoạn viết hay nhất bài.** Che hết nội dung, chỉ để lại từ đầu câu, bạn vẫn thấy được lập luận:
+Theo tôi, đây là đoạn đáng học nhất của bài. Chỉ đọc từ đầu câu đã thấy được lập luận:
 
 > **Despite** ... **First** ... **While** ... **Second** ... **Although** ... **Consequently** ...
 
-Đoạn có hình 1 + 2 + 2 + 1: một câu chủ đề, hai cặp, một câu gom lại.
-
-| | Vấn đề | Cách có sẵn, và vì sao chưa đủ |
+| | Vấn đề | Cách đã có và hạn chế |
 |---|---|---|
 | **Bộ nhớ** | I2.2 | I2.3 |
 | **Tính toán** | I2.4 | I2.5 |
-| **Gom lại** | I2.6: thiếu một khung chung cho *cả hai* | |
+| **Kết luận chung** | I2.6 | |
 
-**Hai câu ngắn đặt đúng chỗ.** I2.1 và I2.2 đều 10 từ. Đây là lúc vấn đề xuất hiện lần đầu, nên câu phải nhẹ. Chi tiết để dành cho câu sau.
+**Vấn đề được nêu bằng câu ngắn.** I2.1 dài 10 từ, I2.2 dài 9 từ. Chi tiết nằm ở các câu sau.
 
-**Khen đủ một vế, rồi chỉ ra chỗ thiếu.** I2.3 và I2.5 đều thừa nhận cách có sẵn làm được gì, trước khi nói nó thiếu gì. Tác giả các bài kia không thấy bị chê, còn người đọc thì thôi hỏi "sao không dùng adapter?". Hai câu cùng một hình nhưng đổi *While* thành *Although*, nên không bị lặp.
+**Ghi nhận ưu điểm của cách đã có, rồi mới nêu hạn chế.** I2.3 và I2.5 đều nói phương pháp trước làm được gì, rồi mới nói còn thiếu gì. Hai câu có cấu trúc giống nhau nhưng dùng hai từ nối khác nhau, *While* và *Although*.
 
-**Câu cuối mới là lý do bài tồn tại.** I2.2 và I2.4 riêng lẻ thì đã có người giải. I2.6 nói chưa ai giải *cả hai cùng lúc*. Từ *unified* gánh cả lập luận này. Bỏ I2.6 đi, bài sẽ trông như hai cải tiến rời ghép lại.
+**I2.6 nêu lý do cần bài này.** Từng vấn đề riêng lẻ đã được xử lý một phần. Điều còn thiếu là một cách xử lý *cả hai*, thể hiện qua từ *unified*. Không có câu này, bài dễ bị xem là ghép hai cải tiến không liên quan.
 
 <span class="mau">Mẫu</span> Despite [strength], [approach] faces [difficulty]. First, [problem 1]. While [fix A] helps, it still [shortfall]. Second, [problem 2]. Although [fix B] can [benefit], it requires [cost]. Consequently, we lack [one thing that solves both].
 { .dongmau }
 
-## Đoạn 3: Làm mềm từng chỗ { #i3 }
+## Đoạn 3: Cách giải { #i3 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2610.32115v1#S1.p3">Mở bản gốc tại đây</button>
 
 <ul class="mach">
-<li><b>I3.1</b> <span><em>To address...</em> Giới thiệu EDWARD-NMT, báo trước có <em>hai</em> kiểu thích ứng. (30 từ)</span></li>
-<li><b>I3.2</b> <span><em>To overcome...</em> bộ nhớ: dùng kiểu Matryoshka cho chiều của chuyên gia, nhờ đó cắt được mạng con. (24 từ)</span></li>
-<li><b>I3.3</b> <span><em>To eliminate...</em> tính toán cứng: thay top-k bằng bộ định tuyến sigmoid, nhờ đó mỗi token tự chọn số chuyên gia. (28 từ)</span></li>
-<li><b>I3.4</b> <span><em>Finally, to ensure...</em> mạng con bị cắt mạnh vẫn dịch tốt: thêm hàm mất mát nhất quán kép. (28 từ)</span></li>
+<li><b>I3.1</b> <span><em>To address...</em> Giới thiệu EDWARD-NMT và cho biết có <em>hai</em> kiểu thích ứng. (30 từ)</span></li>
+<li><b>I3.2</b> <span><em>To overcome...</em> Về bộ nhớ: áp dụng ý tưởng Matryoshka cho kích thước của expert, để cắt được mạng con khi chạy. (24 từ)</span></li>
+<li><b>I3.3</b> <span><em>To eliminate...</em> Về tính toán: thay top-k bằng router sigmoid, để mỗi token tự quyết định dùng bao nhiêu expert. (28 từ)</span></li>
+<li><b>I3.4</b> <span><em>Finally, to ensure...</em> Để mạng con bị cắt nhiều vẫn dịch tốt: thêm loss dual-consistency. (28 từ)</span></li>
 </ul>
 
-**Bốn câu, cùng một khuôn:**
+**Bốn câu có cùng cấu trúc:** mục đích trước, kỹ thuật sau.
 
 > To [mục đích], we [động từ] [kỹ thuật], [tác dụng].
 
-Đây là quyết định viết quan trọng nhất đoạn này. Khi gặp chữ *Matryoshka*, người đọc **đã biết nó dùng để làm gì**. Ai chưa từng nghe Matryoshka vẫn hiểu câu: đó là thứ giúp giảm bộ nhớ.
-
-Thử đảo lại, đặt kỹ thuật lên trước:
+Nhờ vậy, khi gặp từ *Matryoshka*, người đọc đã biết nó liên quan tới việc giảm bộ nhớ. So với cách viết ngược lại:
 
 > We use Matryoshka-style nested widths inside each expert in order to reduce memory.
 
-Vẫn đúng, nhưng người đọc phải ôm một cái tên lạ cho tới cuối câu mới biết vì sao nó ở đó.
+Câu này vẫn đúng, nhưng thuật ngữ lạ đến trước và lý do đến sau cùng.
 
-**Lặp lại từ của đoạn 2.** Đoạn 2 nói *bottlenecks*, I3.2 lại nói *bottlenecks*. Đoạn 2 nói *rigid*, I3.3 lại nói *rigid*. Tác giả không đổi từ cho văn vẻ. Nhờ vậy người đọc tự nối lời giải với đúng vấn đề của nó.
+**Dùng lại từ khóa của đoạn 2.** *Bottlenecks* có ở cả I2.1 và I3.2. *Rigid* có ở cả I2.4 và I3.3. Việc lặp từ giúp nối lời giải với vấn đề tương ứng.
 
-| Vấn đề ở đoạn 2 | Từ được lặp lại | Lời giải ở đoạn 3 |
+| Vấn đề ở đoạn 2 | Từ được dùng lại | Lời giải ở đoạn 3 |
 |---|---|---|
-| I2.2 bộ nhớ | *bottlenecks, memory* | I3.2 |
+| I2.1-I2.2 bộ nhớ | *bottlenecks, memory* | I3.2 |
 | I2.4 tính toán | *rigid, top-k* | I3.3 |
 | (chưa nêu) | | I3.4 |
 
-**I3.4 trả lời câu hỏi mà I3.2 vừa gây ra.** Đọc tới "cắt mạng", ai cũng nghĩ: cắt thì kém đi chứ? I3.4 nhận luôn điều đó bằng từ *aggressively truncated*, rồi đưa cách giữ chất lượng. Đây là lý do bài có *hai* vấn đề nhưng *ba* phần: phần ba đỡ cho phần một.
+**I3.4 xử lý hệ quả của I3.2.** Cắt nhỏ mạng thì chất lượng có thể giảm. I3.4 thừa nhận điều này bằng cụm *aggressively truncated*, rồi nêu cách giữ chất lượng. Vì thế bài có hai vấn đề nhưng ba phần.
 
-**Động từ nói đúng mức mới.** *Apply* cho thứ của người khác (có trích dẫn), *replace* cho thứ được thay, *introduce* cho thứ tự làm ra. Người đọc biết cái gì mượn, cái gì mới, mà không cần giải thích.
+**Chọn động từ theo mức độ mới.** *Apply* dùng cho kỹ thuật đã có (kèm trích dẫn), *replace* cho phần được thay, *introduce* cho loss do bài đề xuất.
 
 <span class="mau">Mẫu</span> To address this gap, we propose [NAME], which adapts in two ways. To overcome [problem 1], we apply [technique], allowing [effect]. To eliminate [problem 2], we replace [old] with [new]. Finally, to ensure [quality], we introduce [part 3].
 { .dongmau }
@@ -113,41 +107,39 @@ Vẫn đúng, nhưng người đọc phải ôm một cái tên lạ cho tới c
 <button class="goc" type="button" data-src="https://arxiv.org/html/2610.32115v1#S1.p4">Mở bản gốc tại đây</button>
 
 <ul class="mach">
-<li><b>I4.1</b> <span>Bốn bộ dữ liệu. (20 từ, gần như chép lại A5)</span></li>
-<li><b>I4.2</b> <span>Cỡ lớn nhất hơn Transformer Big, các cỡ nhỏ vẫn tốt. (17 từ)</span></li>
-<li><b>I4.3</b> <span><em>Our full model..., while our smallest variant...</em>: hai đầu của dải kích cỡ, đều cắt từ một checkpoint. (27 từ)</span></li>
+<li><b>I4.1</b> <span>Bốn bộ dữ liệu. (17 từ, giống A5 và có thêm trích dẫn)</span></li>
+<li><b>I4.2</b> <span>Bản đầy đủ hơn Transformer Big, các bản nhỏ vẫn tốt. (17 từ)</span></li>
+<li><b>I4.3</b> <span>Bản đầy đủ ngang với các MoE gọn nhẹ gần đây, bản nhỏ nhất hơn Transformer Base, tất cả lấy từ một checkpoint. (26 từ)</span></li>
 <li><b>I4.4</b> <span>Dẫn vào danh sách đóng góp. (6 từ)</span></li>
 </ul>
 
-**Chỉ nêu hai đầu.** I4.3 nói cỡ lớn nhất và cỡ nhỏ nhất. Hai cỡ ở giữa để người đọc tự suy ra. Như vậy gọn hơn nhiều so với kể cả bốn cỡ.
+**Chỉ nêu bản lớn nhất và bản nhỏ nhất.** I4.3 không liệt kê cả bốn cỡ, nên câu gọn hơn.
 
-**Mỗi cỡ có một đối thủ vừa tầm.** Cỡ lớn so với các MoE, cỡ nhỏ so với Transformer Base. So sánh công bằng thì câu mới có sức nặng.
+**So sánh mỗi bản với một nhóm mô hình.** Bản lớn so với các MoE, bản nhỏ nhất so với Transformer Base.
 
-**Đây cũng là đoạn yếu nhất.** I4.1 lặp lại abstract mà không thêm gì. *Highly capable* và *strong performance* không có số đi kèm. Đoạn kết quả mà không có con số nào thì người đọc chỉ có thể tin, không thể đánh giá. [Gợi ý sửa](cho-vuong.md#khong-co-so).
+**Điểm yếu:** đoạn này không có số. I4.1 lặp lại abstract, chỉ thêm trích dẫn. *Strong* và *highly capable* không cho biết tốt đến mức nào. Xem [gợi ý sửa](cho-vuong.md#khong-co-so).
 
-## Ba đóng góp { #dong-gop }
+## Danh sách đóng góp { #dong-gop }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2610.32115v1#S1.I1">Mở bản gốc tại đây</button>
 
 <ul class="mach">
-<li><b>1</b> <span><em>We propose...</em> kiến trúc, gộp cả phần co giãn chuyên gia lẫn phần định tuyến. (19 từ)</span></li>
-<li><b>2</b> <span><em>We formulate...</em> hàm mất mát nhất quán kép, làm ngay trong lúc huấn luyện. (22 từ)</span></li>
-<li><b>3</b> <span><em>We demonstrate...</em> một lần huấn luyện cho ra cả họ mạng con dùng được. (30 từ)</span></li>
+<li><b>1</b> <span><em>We propose...</em> kiến trúc, gồm cả phần expert co giãn và phần router. (19 từ)</span></li>
+<li><b>2</b> <span><em>We formulate...</em> loss dual-consistency, dùng ngay trong lúc huấn luyện. (22 từ)</span></li>
+<li><b>3</b> <span><em>We demonstrate...</em> một lần huấn luyện cho ra nhiều mạng con dùng được. (30 từ)</span></li>
 </ul>
 
-**Ba động từ, ba loại đóng góp.** *Propose* một vật, *formulate* một công thức, *demonstrate* một sự thật. Chỉ đọc ba động từ đã biết bài có đủ thiết kế, phương pháp và bằng chứng.
+**Mỗi động từ ứng với một loại đóng góp:** *propose* cho kiến trúc, *formulate* cho loss, *demonstrate* cho kết quả thực nghiệm.
 
-**Không chép lại đoạn 3.** Đoạn 3 chia thành co giãn, định tuyến, nhất quán. Danh sách này gộp hai cái đầu làm một, để dành gạch thứ ba cho *kết quả*. Danh sách nhờ vậy có thêm góc nhìn, không phải bản tóm tắt thứ hai.
+**Cách chia khác đoạn 3.** Đoạn 3 tách expert co giãn, router và loss thành ba câu. Danh sách này gộp hai phần đầu, để gạch thứ ba nói về kết quả.
 
-**Mỗi gạch đúng một câu.** Người chỉ lướt danh sách vẫn nắm được cả bài.
-
-## Introduction khác abstract ở đâu
+## So sánh với abstract
 
 | | Abstract | Introduction |
 |---|---|---|
-| Điểm mở | MoE | Bài toán dịch máy, rồi mới tới MoE |
-| Hai vấn đề | Gói trong một câu | Mỗi vấn đề một câu, kèm lý do cách cũ chưa đủ |
-| Phần nhất quán kép | Có mặt, chưa rõ vì sao cần | Nói rõ: để mạng con bị cắt vẫn dịch tốt |
-| Kết quả | Hai câu, không số | Ba câu, vẫn không số |
+| Câu mở | Nói về MoE | Nói về bài toán dịch máy, rồi tới MoE |
+| Hai vấn đề | Trong một câu | Mỗi vấn đề một câu, kèm một câu về cách đã có |
+| Dual-consistency | Có nêu, chưa nói vì sao cần | Nói rõ: để mạng con bị cắt vẫn dịch tốt |
+| Kết quả | Hai câu, không có số | Hai câu, không có số |
 
-Introduction **không kể chuyện mới**. Nó mở rộng từng chỗ mà abstract phải nói tắt. Người đọc đi từ abstract sang đây luôn thấy đường quen.
+Nội dung chính giống nhau. Introduction giải thích thêm những chỗ abstract chỉ nói ngắn.

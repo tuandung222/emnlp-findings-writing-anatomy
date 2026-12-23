@@ -1,18 +1,16 @@
-# Tám lý do dễ đọc
+# Tám đặc điểm giúp bài dễ đọc
 
-Mỗi mục trả lời ba câu: tác giả làm gì, vì sao nó giúp người đọc, và bỏ nó đi thì sao.
+Với mỗi đặc điểm, trang này nói tác giả làm gì, vì sao cách đó có ích, và khi nào nên cẩn thận. Phần "vì sao" là cách lý giải của trang này.
 
-## 1. Vấn đề và lời giải soi gương nhau { #ly-do-1 }
+## 1. Mỗi vấn đề có một lời giải tương ứng { #ly-do-1 }
 
-Đoạn 2 của introduction nêu **bộ nhớ** rồi **tính toán**. Đoạn 3 giải **bộ nhớ** rồi **tính toán**. Cùng số lượng, cùng thứ tự, cùng từ khóa.
+Đoạn 2 của introduction nêu vấn đề **bộ nhớ** rồi tới **tính toán**. Đoạn 3 giải **bộ nhớ** rồi tới **tính toán**, và dùng lại các từ *bottlenecks*, *rigid*. Sau đó mới tới phần thứ ba, là loss giữ chất lượng.
 
-**Vì sao giúp:** đọc xong đoạn 2, trong đầu người đọc có hai ô trống. Đoạn 3 lần lượt điền vào từng ô. Không phải tự hỏi "cái này để giải quyết cái nào?".
+Đọc tới lời giải nào cũng biết nó dành cho vấn đề nào. Nếu đoạn 3 nói về router trước, nội dung vẫn đủ nhưng người đọc phải tự ghép lại.
 
-**Bỏ đi thì sao:** nếu đoạn 3 kể định tuyến trước rồi mới tới co giãn, nội dung không đổi, nhưng người đọc phải tự đối chiếu ngược.
+Thứ tự này được giữ ở tên bài, abstract, introduction và các mục phương pháp, trừ cuối [mục 3.1](https://arxiv.org/html/2610.32115v1#S3.SS1.p3). Phần kết quả và ablation thì sắp xếp theo cách khác.
 
-Thứ tự này được giữ gần như suốt bài. Tôi chỉ thấy một chỗ đảo: cuối [mục 3.1](https://arxiv.org/html/2610.32115v1#S3.SS1.p3), khi nhắc lại hai hạn chế của MoE thường, bài nêu tính toán trước.
-
-## 2. Tên phương pháp là mục lục { #ly-do-2 }
+## 2. Tên phương pháp nêu đủ ba phần chính { #ly-do-2 }
 
 | Trong tên | Trong abstract | Trong introduction | Trong phương pháp |
 |---|---|---|---|
@@ -20,81 +18,67 @@ Thứ tự này được giữ gần như suốt bài. Tôi chỉ thấy một c
 | **A**daptive **R**outing | A4 (ii) | I3.3 | Mục 3.3 |
 | **D**ual-consistency | A4 (iii) | I3.4 | Mục 3.4 |
 
-**Vì sao giúp:** nhớ tên là nhớ được cấu trúc. Đang đọc mục 3.3 mà quên mình ở đâu, chỉ cần nhìn lại cái tên.
+Nhớ được tên là nhớ được ba phần chính và thứ tự của chúng. Nhiều tên viết tắt chỉ để dễ gọi, không có tác dụng này.
 
-**Bỏ đi thì sao:** một cái tên chỉ để kêu cho hay vẫn dùng được, nhưng người đọc phải học thuộc thêm một danh sách ba phần.
+## 3. Nêu mục đích trước, kỹ thuật sau { #ly-do-3 }
 
-## 3. Mục đích đứng trước kỹ thuật { #ly-do-3 }
+Trong đoạn 3 của introduction, ba câu mở bằng *To [động từ]* và câu thứ tư mở bằng *Finally, to ensure*. Tính trên cả introduction, tỉ lệ câu mở bằng *To...* là 16%. Ở 13 paper đoạt giải, tỉ lệ này từ 0% đến 11%.
 
-Ba câu trong introduction mở bằng *To [động từ]*, câu thứ tư là *Finally, to ensure*. Tính theo tỉ lệ câu mở thẳng bằng *To...*, bài này là 16%, còn 13 paper đoạt giải nằm trong khoảng 0-11%.
+Cách viết này hợp với bài có nhiều thuật ngữ, vì người đọc biết lý do trước khi gặp tên kỹ thuật.
 
-**Vì sao giúp:** thuật ngữ lạ chỉ đáng sợ khi người đọc chưa biết nó dùng để làm gì. Biết trước mục đích, họ có chỗ để đặt thuật ngữ vào.
+Phần phương pháp cũng có nhiều câu như vậy, chẳng hạn khi giới thiệu loss phụ cho router, cách truyền gradient, và cách điều chỉnh expert dùng chung theo hướng dịch.
 
-**Bỏ đi thì sao:** đoạn 3 sẽ thành danh sách ba kỹ thuật. Người ngoài ngành bỏ cuộc ở chữ *Matryoshka*.
+## 4. Dùng từ nối ở đầu câu { #ly-do-4 }
 
-Bài dùng lại khuôn này trong phần phương pháp: trước hàm mất mát phụ, trước ước lượng gradient, trước chuyên gia dùng chung đều có một vế *To...*.
+Mười câu của đoạn 2 và 3 lần lượt mở bằng *Despite, First, While, Second, Although, Consequently, To, To, To, Finally*. Tính cả introduction, **58%** số câu mở bằng từ nối kiểu này. Trong 13 paper đoạt giải, bài cao nhất là 41%.
 
-## 4. Đầu câu nào cũng có biển chỉ đường { #ly-do-4 }
+Từ nối cho biết câu sắp tới bổ sung, phản biện hay kết luận.
 
-*Despite, First, While, Second, Although, Consequently, To, To, To, Finally*: đó là từ đầu của cả 10 câu trong đoạn 2 và 3. Tính cả introduction là **58%** số câu. Cao nhất trong 13 paper đoạt giải là 41%.
+!!! warning "Khi nào nên cẩn thận"
+    Từ nối chỉ có ích khi quan hệ giữa hai câu có thật. Thêm *Furthermore* vào giữa hai câu không liên quan thì chúng vẫn không liên quan. Mức 58% cũng rất cao: hơn một nửa trong 13 paper đoạt giải ở dưới 20%.
 
-**Vì sao giúp:** từ đầu câu cho biết câu này sẽ làm gì (thêm, phản lại, kết luận) trước khi đọc nội dung. Người đọc không phải đoán quan hệ giữa hai câu.
+## 5. Tránh câu quá dài trong introduction { #ly-do-5 }
 
-**Bỏ đi thì sao:** đoạn 2 sẽ là sáu nhận định đứng cạnh nhau. Vẫn đúng ngữ pháp, nhưng lập luận biến mất.
+Câu dài nhất trong introduction là **30 từ**. Ở 13 paper đoạt giải, con số này từ **32 đến 56 từ**. Câu của EDWARD-NMT không ngắn (trung bình 20 từ), nhưng độ dài khá đều và không có câu nào quá dài.
 
-!!! warning "Đừng rắc từ nối bừa"
-    Ở đây từ nối đúng vì quan hệ giữa các câu có thật: vấn đề, cách cũ, chỗ thiếu, hệ quả. Thêm *Furthermore* vào hai câu không liên quan thì chúng vẫn không liên quan. 58% cũng là mức rất cao. Nhiều bài hay chỉ khoảng 10-20%, vì họ nối câu bằng cách nhắc lại từ cũ.
+Khi cần viết dài, bài đánh số các phần trong câu. A4 dài 48 từ, chia thành (i), (ii), (iii). Câu liệt kê dữ liệu ở mục 4.1 dài hơn nữa và cũng được đánh số.
 
-## 5. Introduction không có câu nào quá 30 từ { #ly-do-5 }
-
-Câu dài nhất của introduction là 30 từ. Trong 13 paper đoạt giải, câu dài nhất của mỗi bài từ **32 đến 57 từ**.
-
-**Vì sao giúp:** câu của bài này không hề ngắn (trung bình 20 từ) và đầy thuật ngữ. Giữ mức trần khiến người đọc không bao giờ phải quay lại đầu câu.
-
-**Khi buộc phải viết dài** thì câu được cắt sẵn. A4 dài 48 từ nhưng chia ba bằng (i), (ii), (iii). Câu kể dữ liệu ở mục 4.1 còn dài hơn, cũng nhờ đánh số mà đọc được.
-
-Phần phương pháp còn chặt hơn: trung bình 16 từ mỗi câu, hơn một phần ba số câu từ 12 từ trở xuống. Chỗ nào nhiều công thức thì câu văn ngắn lại.
+Phần phương pháp có câu ngắn hơn: trung bình 16 từ, và 39% số câu từ 12 từ trở xuống. Một phần là do công thức đứng riêng dòng cắt câu thành nhiều đoạn, nên con số này không so trực tiếp được với các phần ít công thức.
 
 --8<-- "theo-muc.md"
 
 <small>Mỗi công thức, và mỗi cặp ngôn ngữ như En↔De, tính là một từ. Không tính trích dẫn và chú thích hình, bảng.</small>
 
-## 6. Từ trái nghĩa làm hộ phần giải thích { #ly-do-6 }
+## 6. Dùng các cặp từ trái nghĩa { #ly-do-6 }
 
-| Nhóm từ cho cái cũ | Nhóm từ cho cái mới |
+| Khi nói về cách cũ | Khi nói về cách mới |
 |---|---|
-| *entire* pool | *sub-networks* |
+| *entire* expert pool | *sub-networks* |
 | *rigid* | *elastic, adaptive* |
 | *statically fixed, static* | *dynamically, dynamic* |
-| *identical* compute budget | token tự chọn số chuyên gia |
+| *identical* compute budget | mỗi token tự quyết định số expert |
 
-**Vì sao giúp:** người đọc *cảm* được lời giải khớp với vấn đề trước khi hiểu kỹ thuật. Cứng thì làm mềm, cố định thì cho thay đổi.
+Các cặp từ này cho thấy lời giải thay đổi đúng chỗ đang bị cố định. Nếu vấn đề được gọi là *inefficient* còn lời giải được gọi là *novel* thì mối liên hệ đó không hiện ra.
 
-**Bỏ đi thì sao:** nếu vấn đề được gọi là *inefficient* còn lời giải được gọi là *novel*, hai bên không còn dính vào nhau.
+Mặt trái là lặp nhiều: *dynamic* và *dynamically* xuất hiện 23 lần trong cả bài, chưa tính tiêu đề và chú thích.
 
-Mặt trái: *dynamic* và *dynamically* xuất hiện 23 lần trong cả bài. Đến mục 3 thì từ này đã bớt sức nặng.
+## 7. Nêu hạn chế của các cách đã có { #ly-do-7 }
 
-## 7. Chặn sẵn câu hỏi "sao không dùng cách có sẵn?" { #ly-do-7 }
+Ngay sau mỗi vấn đề là một câu về cách đã có và hạn chế của nó (I2.3, I2.5). Related work làm việc này chi tiết hơn: cả bốn đoạn đều bắt đầu từ công trình khác và kết thúc ở phần của bài này.
 
-Ngay sau mỗi vấn đề là một câu nói về cách giải đã có và chỗ thiếu của nó (I2.3, I2.5). Related work làm lại việc đó chi tiết hơn: cả bốn đoạn đều bắt đầu từ công trình khác và kết thúc ở phần của bài này.
+Người trong ngành đọc tới vấn đề bộ nhớ có thể nghĩ ngay tới adapter. Nêu sớm hạn chế của adapter giúp trả lời ngay câu hỏi đó.
 
-**Vì sao giúp:** người đọc trong ngành luôn nghĩ ngay tới cách có sẵn. Không trả lời thì họ mang câu hỏi đó đi suốt phần sau và không tập trung được.
+## 8. Nhắc lại ý chính và bổ sung chi tiết { #ly-do-8 }
 
-**Bỏ đi thì sao:** đoạn 2 chỉ còn hai lời than. Người phản biện sẽ viết hộ phần còn thiếu.
+Ba ý *bộ nhớ, tính toán, chất lượng của mạng con* có ở tên bài, abstract, introduction, related work, phương pháp, kết quả và kết luận. Tên bài chỉ nêu tên kỹ thuật, introduction giải thích vì sao cần, phần phương pháp mới đưa công thức.
 
-## 8. Lặp có chủ đích, mỗi lần thêm một lớp { #ly-do-8 }
+Không phải lần lặp nào cũng có ích. I4.1 nhắc lại A5 và chỉ thêm trích dẫn.
 
-Câu chuyện *bộ nhớ, tính toán, chất lượng* xuất hiện ở tên bài, abstract, introduction, related work, phương pháp, kết quả và kết luận. Mỗi lần sâu hơn lần trước một bậc.
+Trang [Cách nhắc lại ý chính](y-chinh.md) liệt kê từng lần nhắc lại và thông tin được thêm.
 
-**Vì sao giúp:** lần đầu người đọc nghe tên, lần hai hiểu vì sao cần, lần ba mới gặp công thức. Tới lúc khó nhất thì ý chính đã quen.
+## Danh sách 13 paper so sánh { #muoi-ba-paper }
 
-**Ranh giới với lặp thừa:** lặp có ích khi lần sau *thêm* điều gì đó. I4.1 lặp lại A5 mà không thêm gì, nên đó là lặp thừa.
-
-Xem từng lớp ở [Sợi chỉ xuyên suốt](soi-chi.md).
-
-## 13 paper đoạt giải là những bài nào? { #muoi-ba-paper }
-
-Đây là 13 bài đã phân tích ở [repo trước](https://tuandung222.github.io/paper-opening-anatomy/), đều được trao giải hoặc vào danh sách vinh danh năm 2025-2026. Ở trang này, chúng chỉ làm **mốc so sánh**: nói "câu dài nhất 30 từ" thì khó biết là ngắn hay dài, đặt cạnh 13 bài này mới rõ.
+Đây là 13 bài đã phân tích ở [repo trước](https://tuandung222.github.io/paper-opening-anatomy/), đều được trao giải hoặc vào danh sách vinh danh năm 2025-2026. Ở trang này, chúng chỉ dùng làm **mốc so sánh**: chỉ nhìn con số 30 từ thì khó biết câu đó ngắn hay dài.
 
 | Tên gọi tắt | Paper | Giải |
 |---|---|---|
@@ -112,13 +96,13 @@ Xem từng lớp ở [Sợi chỉ xuyên suốt](soi-chi.md).
 | [Superposition](https://tuandung222.github.io/paper-opening-anatomy/papers/12-superposition/) | [Superposition Yields Robust Neural Scaling](https://arxiv.org/abs/2505.10465) | NeurIPS 2025, Best Paper Runner-up |
 | [1000 Layers](https://tuandung222.github.io/paper-opening-anatomy/papers/13-1000-layers/) | [1000 Layer Networks for Self-Supervised RL: Scaling Depth Can Enable New Goal-Reaching Capabilities](https://arxiv.org/abs/2503.14858) | NeurIPS 2025, Best Paper |
 
-Bấm tên gọi tắt để xem bài phân tích, bấm tên paper để xem bản gốc trên arXiv. 13 bài này không đại diện cho mọi paper hay, và giải thưởng trao cho nghiên cứu chứ không trao cho câu văn.
+Bấm tên gọi tắt để xem bài phân tích, bấm tên paper để xem bản gốc trên arXiv. 13 bài này không đại diện cho mọi paper hay. Giải thưởng cũng được trao cho kết quả nghiên cứu, không phải cho cách viết.
 
-## Bảng số { #bang-so }
+## Bảng số liệu { #bang-so }
 
 --8<-- "so-13.md"
 
-- **Từ chỉ đường:** câu mở bằng *First, However, While, Although, Despite, Consequently, To..., Finally* và các từ tương tự.
+- **Từ nối đầu câu:** câu mở bằng *First, However, While, Although, Despite, Consequently, To..., Finally* và các từ tương tự.
 - **Từ khen:** câu có *novel, seamless, robust, crucial, significant, highly, strong, powerful, superior, high-performing, state-of-the-art* và các từ tương tự, kể cả khi khen công trình khác.
-- Introduction của EDWARD-NMT chỉ có 19 câu, nên mỗi câu ứng với khoảng 5%. Đừng đọc chênh lệch vài phần trăm như một khác biệt thật.
+- Introduction của EDWARD-NMT chỉ có 19 câu, nên mỗi câu ứng với khoảng 5%. Vì vậy, chênh lệch vài phần trăm chưa nói lên điều gì. Thứ hạng về từ khen cũng thay đổi nếu dùng danh sách từ khác.
 - Danh sách từ đầy đủ và cách tách câu nằm trong `scripts/measure.py`.

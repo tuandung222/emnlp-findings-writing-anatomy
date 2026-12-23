@@ -63,7 +63,7 @@ def sentences(t):
 
 
 def n_words(s):
-    return len(s.replace("[C]", "").split())
+    return len(re.sub(r"\s*\[C\]", "", s).split())  # bỏ cả khoảng trắng để dấu câu sau trích dẫn không thành một từ
 
 
 def section(doc, sid):
@@ -90,6 +90,12 @@ def lengths(paras):
     return {"sents": len(n), "words": sum(n), "mean": round(st.mean(n), 1), "max": max(n),
             "short": round(100 * sum(x <= SHORT for x in n) / len(n)),
             "long": round(100 * sum(x >= LONG for x in n) / len(n))}
+
+
+def praise(paras):
+    s = " ".join(x for p in paras for x in p)
+    k = len(re.findall(PRAISE, s))
+    return {"praise": k, "praise_per_1000": round(1000 * k / n_words(s))}
 
 
 def style(paras):
@@ -121,7 +127,7 @@ def rhythm(groups, label):
 def strips(me, others):
     """Bốn dải chấm: 13 paper đoạt giải (xám) và EDWARD-NMT (nổi)."""
     rows = [("max", "Câu dài nhất (từ)", 60), ("words", "Độ dài introduction (từ)", 1800),
-            ("signpost", "Câu mở bằng từ chỉ đường (%)", 70), ("praise", "Câu có từ khen (%)", 70)]
+            ("signpost", "Câu mở bằng từ nối (%)", 70), ("praise", "Câu có từ khen (%)", 70)]
     w, x0, x1, rh = 336, 10, 326, 66  # vừa màn hình điện thoại
     out = []
     for i, (key, title, top) in enumerate(rows):
@@ -149,7 +155,7 @@ def main():
     data = {"paper": PAPER,
             "abstract": [n_words(s) for p in secs["Abstract"] for s in p],
             "intro": [[n_words(s) for s in p] for p in secs["Introduction"]],
-            "sections": {k: lengths(v) for k, v in secs.items()},
+            "sections": {k: {**lengths(v), **praise(v)} for k, v in secs.items()},
             "intro_style": me, "award_intros": dict(others)}
     (ROOT / "data/metrics.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
 
@@ -166,7 +172,11 @@ def main():
     t += [f'| {k} | {v["sents"]} | {v["mean"]:.0f} | {v["max"]} | {v["short"]}% | {v["long"]}% |'
           for k, v in data["sections"].items()]
     (sn / "theo-muc.md").write_text("\n".join(t) + "\n")
-    t = ["| Introduction | Số từ | Câu dài nhất | Từ chỉ đường | Mở bằng *To...* | Từ khen |", "|---|--:|--:|--:|--:|--:|"]
+    t = ["| Mục | Số từ khen | Trên mỗi 1.000 từ |", "|---|--:|--:|"]
+    t += [f'| {k} | {v["praise"]} | {v["praise_per_1000"]} |'
+          for k, v in sorted(data["sections"].items(), key=lambda kv: -kv[1]["praise_per_1000"])]
+    (sn / "tu-khen.md").write_text("\n".join(t) + "\n")
+    t = ["| Introduction | Số từ | Câu dài nhất | Từ nối đầu câu | Mở bằng *To...* | Từ khen |", "|---|--:|--:|--:|--:|--:|"]
     t += [f'| {n} | {m["words"]} | {m["max"]} | {m["signpost"]}% | {m["purpose"]}% | {m["praise"]}% |'
           for n, m in [("**EDWARD-NMT**", me)] + others]
     (sn / "so-13.md").write_text("\n".join(t) + "\n")

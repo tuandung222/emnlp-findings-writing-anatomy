@@ -1,26 +1,26 @@
 # Giải phẫu cách viết một paper EMNLP Findings
 
-Vì sao một paper ở Findings lại dễ đọc, dễ hiểu đến vậy? Repo này phân tích cách viết của **một** paper, từ tên bài tới phụ lục, đào sâu nhất vào **abstract** và **introduction**.
+Repo này phân tích cách viết của **một** paper EMNLP Findings, từ tên bài tới phụ lục, để tìm hiểu vì sao bài dễ đọc. Phần lớn dành cho **abstract** và **introduction**.
 
 Paper: [EDWARD-NMT](https://arxiv.org/abs/2610.32115) (Edward Nguyen và cộng sự, EMNLP 2026 Findings).
 
 **Đọc bản web:** https://tuandung222.github.io/emnlp-findings-writing-anatomy/
 
-## Câu trả lời ngắn
+## Tóm tắt
 
-Tác giả chỉ kể một câu chuyện, theo một thứ tự, và kể lại nó ở mọi phần của bài: hai thứ đang bị cứng, làm mềm từng thứ, rồi thêm một thứ để giữ chất lượng.
+Cả bài xoay quanh một ý chính: MoE thường cố định bộ nhớ và lượng tính toán, bài này cho cả hai thay đổi được, rồi thêm một loss để các mạng con cắt ra vẫn dịch tốt.
 
 ## Nội dung
 
-| Trang | Có gì |
+| Trang | Nội dung |
 |---|---|
 | [Abstract](docs/abstract.md) | Bảy câu, từng câu một |
 | [Introduction](docs/introduction.md) | Bốn đoạn và ba đóng góp, từng câu một |
-| [Tám lý do dễ đọc](docs/ly-do.md) | Cơ chế, kèm số đo so với 13 paper đoạt giải |
-| [Sợi chỉ xuyên suốt](docs/soi-chi.md) | Một ý được kể lại qua cả bài ra sao |
-| [Phần thân bài](docs/than-bai.md) | Related work, phương pháp, hình, kết quả, kết luận, phụ lục |
-| [Chỗ còn vướng](docs/cho-vuong.md) | Chỗ không nên bắt chước, kèm gợi ý sửa |
-| [Khung rút ra](docs/khung.md) | Khung abstract và introduction, có ví dụ điền thử |
+| [Tám đặc điểm](docs/ly-do.md) | Vì sao bài dễ đọc, kèm số đo so với 13 paper đoạt giải |
+| [Cách nhắc lại ý chính](docs/y-chinh.md) | Ý chính được nhắc lại ra sao qua cả bài |
+| [Các phần khác](docs/than-bai.md) | Related work, phương pháp, hình, kết quả, kết luận, phụ lục |
+| [Điểm cần cải thiện](docs/cho-vuong.md) | Chỗ không nên bắt chước, kèm gợi ý sửa |
+| [Khung viết](docs/khung.md) | Khung abstract và introduction, có ví dụ |
 
 ## Chạy trên máy
 
