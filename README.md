@@ -1,4 +1,4 @@
-# Giải phẫu cách viết của EDWARD-NMT
+# Giải phẫu cách viết một paper EMNLP Findings
 
 Vì sao một paper ở Findings lại dễ đọc, dễ hiểu đến vậy? Repo này phân tích cách viết của **một** paper, từ tên bài tới phụ lục, đào sâu nhất vào **abstract** và **introduction**.
 
