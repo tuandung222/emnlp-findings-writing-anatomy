@@ -1,9 +1,9 @@
 site_name: Giải phẫu cách viết của EDWARD-NMT
 copyright: 'Phần phân tích: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Paper gốc thuộc về các tác giả của EDWARD-NMT.'
 site_description: Vì sao một paper EMNLP Findings lại dễ đọc. Phân tích từng câu abstract và introduction.
-site_url: https://tuandung222.github.io/edward-nmt-writing-anatomy/
-repo_url: https://github.com/tuandung222/edward-nmt-writing-anatomy
-repo_name: edward-nmt-writing-anatomy
+site_url: https://tuandung222.github.io/emnlp-findings-writing-anatomy/
+repo_url: https://github.com/tuandung222/emnlp-findings-writing-anatomy
+repo_name: emnlp-findings-writing-anatomy
 
 theme:
   name: material

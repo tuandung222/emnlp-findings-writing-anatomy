@@ -4,7 +4,7 @@ Vì sao một paper ở Findings lại dễ đọc, dễ hiểu đến vậy? Re
 
 Paper: [EDWARD-NMT](https://arxiv.org/abs/2610.32115) (Edward Nguyen và cộng sự, EMNLP 2026 Findings).
 
-**Đọc bản web:** https://tuandung222.github.io/edward-nmt-writing-anatomy/
+**Đọc bản web:** https://tuandung222.github.io/emnlp-findings-writing-anatomy/
 
 ## Câu trả lời ngắn
 
